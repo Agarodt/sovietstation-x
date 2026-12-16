@@ -1,296 +1,185 @@
 <!doctype html>
 <html lang="ru">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SovietStation XQ — управление X32, X Air и Qu с планшета</title>
-<meta name="description" content="Управление микшерами Behringer X32 и X Air, Midas M32 и MR, Allen &amp; Heath Qu Classic с Android по локальной сети.">
-<link rel="icon" href="icon.png?v=xq-r2">
-<style>
-  :root{
-    --bg:#081314; --panel:#102022; --panel-hi:#172d2e; --edge:#284344;
-    --accent:#2dd4bf; --accent-dim:#397e75;
-    --text:#edf7f5; --dim:#aec7c3; --faint:#8da6a3;
-    --max:860px;
-  }
-  *{box-sizing:border-box}
-  html{-webkit-text-size-adjust:100%}
-  body{
-    margin:0; background:radial-gradient(ellipse 720px 430px at 50% 0, #103c36, transparent), var(--bg); color:var(--text);
-    font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
-  }
-  .wrap{max-width:var(--max); margin:0 auto; padding:0 16px}
-  header{padding:64px 0 44px; text-align:center}
-  h1{margin:0 0 18px}
-  .hero-art{display:block; width:min(100%, 360px); height:auto; margin:0 auto; border-radius:10px}
-  .tag{color:var(--dim); margin:0 0 28px; font-size:17px}
-  .cta{
-    display:inline-block; padding:14px 30px; border-radius:8px;
-    background:var(--accent); color:#04222a; text-decoration:none;
-    font-weight:700; font-size:17px; letter-spacing:.01em;
-  }
-  .cta:hover{background:#5eead4}
-  a:focus-visible{outline:2px solid #99f6e4; outline-offset:4px}
-  .table-scroll{overflow-x:auto}
-  .actions{display:flex; gap:12px; justify-content:center; flex-wrap:wrap}
-  .donate{
-    display:inline-block; padding:14px 26px; border-radius:8px;
-    border:1px solid var(--accent-dim); color:var(--accent); text-decoration:none;
-    font-weight:700; font-size:17px; letter-spacing:.01em;
-  }
-  .donate:hover{background:var(--panel-hi)}
-  .support{background:var(--panel); border:1px solid var(--edge); border-radius:10px; padding:22px; text-align:center}
-  .support p{margin:0 0 16px; color:var(--dim)}
-  .note{color:var(--faint); font-size:13px; margin-top:12px}
-  section{padding:28px 0; border-top:1px solid var(--edge)}
-  h2{font-size:13px; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); margin:0 0 16px; font-weight:700}
-  table{width:100%; border-collapse:collapse; font-size:15px}
-  td,th{padding:10px 12px; text-align:left; border-bottom:1px solid var(--edge); vertical-align:top}
-  th{color:var(--dim); font-weight:600; font-size:13px; letter-spacing:.04em; text-transform:uppercase}
-  td:first-child{color:var(--accent); white-space:nowrap; font-weight:600}
-  ul{margin:0; padding-left:20px}
-  li{margin:7px 0}
-  ol{margin:0; padding-left:22px}
-  ol li{margin:10px 0}
-  .cards{display:grid; gap:12px; grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
-  .card{background:var(--panel); border:1px solid var(--edge); border-radius:8px; padding:16px}
-  .card h3{margin:0 0 6px; font-size:15px; color:var(--text)}
-  .card p{margin:0; color:var(--dim); font-size:14px; line-height:1.5}
-  .muted{color:var(--dim)}
-  code{background:var(--panel-hi); padding:1px 4px; border-radius:3px; font-size:13px}
-  a{color:var(--accent)}
-  .dl{
-    display:inline-block; margin-top:12px; padding:9px 18px; border-radius:7px;
-    background:var(--panel-hi); border:1px solid var(--edge); color:var(--accent);
-    text-decoration:none; font-weight:600; font-size:14px;
-  }
-  .dl:hover{background:var(--panel); border-color:var(--accent)}
-  h4{font-size:14px; color:var(--text); margin:24px 0 8px; font-weight:700}
-  .formats{color:var(--faint); font-size:13px; margin-top:18px}
-  footer{padding:32px 0 56px; border-top:1px solid var(--edge); color:var(--faint); font-size:14px}
-  @media (max-width:520px){
-    header{padding:36px 0 28px}
-    td,th{padding:8px 6px}
-    td:first-child{white-space:normal}
-  }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#16202b">
+  <title>SovietStation 6 — управление цифровыми пультами и Wi-Fi-плеер</title>
+  <meta name="description" content="Скачать SovietStation 6 для Android, macOS и Windows. Управляйте X32/M32, X Air/MR, Qu Classic, Soundcraft Ui, Allen &amp; Heath CQ и Behringer WING. Шлюз для iPhone и iPad, MIDI и плеер.">
+  <link rel="canonical" href="https://agarodt.github.io/sovietstation-x/">
+  <meta property="og:title" content="SovietStation 6">
+  <meta property="og:description" content="Шесть семейств пультов, шлюз для iPhone и iPad, MIDI Learn и управление фонограммами. Загрузки и инструкция.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:url" content="https://agarodt.github.io/sovietstation-x/">
+  <meta property="og:image" content="https://agarodt.github.io/sovietstation-x/icon.png?v=6">
+  <meta property="og:image:alt" content="Эмблема SovietStation 6 с фейдерами и звездой на орбите">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="icon.png?v=6">
+  <link rel="apple-touch-icon" href="assets/touch-icon.png">
+  <link rel="stylesheet" href="site.css?v=6">
 </head>
-<body>
-
-<div class="wrap">
-
-<header>
-  <h1><img class="hero-art" src="sovietstation_xq_art.jpg" width="1152" height="768" alt="SovietStation XQ"></h1>
-  <p class="tag">Управление цифровым микшером с планшета.<br>Behringer X32 и X Air, Midas M32 и MR, Allen &amp; Heath Qu Classic.</p>
-  <div class="actions">
-    <a class="cta" href="https://github.com/Agarodt/sovietstation-x/releases/download/1.6/SovietStationXQ-1.6.1.apk">Скачать XQ 1.6.1 для Android</a>
-    <a class="donate" href="https://pay.cloudtips.ru/p/7edfaa87" target="_blank" rel="noopener">♥ Поддержать проект</a>
-  </div>
-  <nav class="actions" aria-label="Загрузки и инструкция">
-    <a class="dl" href="#updates">Что нового</a>
-    <a class="dl" href="#install">Инструкция по установке</a>
-    <a class="dl" href="#players">Плееры для Android, Windows и macOS</a>
-  </nav>
-  <p class="note">Бесплатно · Android 7.0+ · управление по локальной сети</p>
+<body id="top">
+<svg aria-hidden="true" width="0" height="0" style="position:absolute"><defs>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+<symbol id="heart" viewBox="0 0 24 24"><path d="M12 21 3 12a5.6 5.6 0 0 1 8-8l1 1 1-1a5.6 5.6 0 0 1 8 8Z"/></symbol>
+<symbol id="next" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
+</defs></svg>
+<header class="wrap">
+ <a class="wordmark" href="#top"><img src="icon.png?v=6" width="64" height="64" alt="">SovietStation</a>
+ <nav aria-label="По странице">
+  <a href="#updates">Что нового</a><a href="#models">Пульты</a><a href="#players">Плееры<span> и шлюз</span></a><a href="#install">Инструкция</a>
+ </nav>
+ <a class="tip" href="https://pay.cloudtips.ru/p/7edfaa87" rel="noopener" target="_blank"><svg class="ic" aria-hidden="true"><use href="#heart"/></svg>Поддержать</a>
 </header>
-
-<section id="updates">
-  <h2>Последние обновления</h2>
-  <div class="cards">
-    <article class="card">
-      <h3>SovietStation XQ 1.6.1</h3>
-      <ul>
-        <li>Обновили вкладку «Плеер». Рабочая папка и список плейлистов теперь в отдельной панели. Из приложения можно выбрать плейлист, создать папку, скопировать треки и заново загрузить очередь.</li>
-        <li>Кнопка «Править очередь» открывает перестановку и удаление треков из очереди. Кроссфейд, автопереход и перемешивание находятся в меню «Режимы».</li>
-        <li>Обновили дизайн фейдеров. Теперь на экране телефона помещаются восемь канальных полос.</li>
-        <li>Добавили названия параметров эффектов на X32 и X Air. В окне FX теперь видно, за что отвечает каждая ручка.</li>
-      </ul>
-      <a href="https://github.com/Agarodt/sovietstation-x/releases/tag/1.6">Описание релиза XQ 1.6.1</a>
-    </article>
-    <article class="card">
-      <h3>Плееры: рабочая папка и плейлисты</h3>
-      <ul>
-        <li>В плеере для macOS 1.11.3 треки из самой рабочей папки загружаются в очередь при её выборе.</li>
-        <li>На Windows и macOS кнопка «Рабочая папка» открывает системное окно выбора папки. Подпапки появляются в выпадающем списке как отдельные плейлисты.</li>
-        <li>Можно создать подпапку или скопировать выбранные треки из соседней папки. Выбранный плейлист загружает все свои треки в очередь.</li>
-        <li>Меняйте порядок и убирайте треки из очереди без изменений файлов. Кнопка «Загрузить треки из папки заново» восстанавливает очередь.</li>
-        <li>Кроссфейд включён по умолчанию. Плавный переход длится около 0,6 секунды.</li>
-      </ul>
-      <a href="#players">Скачать обновлённые плееры</a>
-    </article>
+<main>
+<div class="lead">
+ <div class="wrap hero">
+  <div class="intro">
+   <div class="eyebrow"><span class="live"></span> Управление звуком по Wi-Fi</div>
+   <h1>SovietStation <em>6</em></h1>
+   <p>Управляйте пультом из зала, запускайте фонограммы и автоматизируйте микс по&nbsp;MIDI. Всё в одной локальной сети.</p>
+   <div class="platforms">
+    <a class="primary" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.0/SovietStation-6-Android.apk"><svg class="ic" aria-hidden="true"><use href="#download"/></svg>Скачать для Android</a>
+    <a class="secondary" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.0/SovietStation-6-macOS.zip"><svg class="ic" aria-hidden="true"><use href="#download"/></svg>macOS</a>
+    <a class="secondary" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.0/SovietStation-6-Windows.zip"><svg class="ic" aria-hidden="true"><use href="#download"/></svg>Windows</a>
+   </div>
+   <p class="fine"><span>Бесплатно · </span>Android 7.0+ · macOS 12+ · Windows x64</p>
+   <div class="jump"><a href="#xq">У меня уже есть XQ</a><i></i><a href="#apple">Как подключить iPhone и iPad</a></div>
   </div>
-  <p><a href="https://github.com/Agarodt/sovietstation-x/releases">Все релизы</a></p>
-</section>
-
-<section>
-  <h2>Какие пульты</h2>
-  <div class="table-scroll">
-  <table>
-    <tr><th>Семейство</th><th>Модели</th><th>Связь</th></tr>
-    <tr>
-      <td>X32 · M32</td>
-      <td>X32, Compact, Producer, Rack, Core, M32, M32R, M32C, M32&nbsp;Live</td>
-      <td class="muted">OSC, UDP&nbsp;10023</td>
-    </tr>
-    <tr>
-      <td>X Air · MR</td>
-      <td>XR12, XR16, XR18, X18, MR12, MR16, MR18</td>
-      <td class="muted">OSC, UDP&nbsp;10024</td>
-    </tr>
-    <tr>
-      <td>Qu Classic</td>
-      <td>Qu-16, Qu-24, Qu-32, Qu-Pac, Qu-SB</td>
-      <td class="muted">TCP&nbsp;51325 / 51326</td>
-    </tr>
-  </table>
-  </div>
-  <p class="note">Возможности Qu зависят от модели. Патч USB на Qu-16 проверен на пульте. Qu-24 показывает патч USB, dSNAKE, Direct Out и маршруты FX.</p>
-</section>
-
-<section>
-  <h2>Что умеет</h2>
-  <div class="cards">
-    <div class="card"><h3>Микшерный стол</h3><p>Фейдеры, mute, соло, панорама, имена и цвета каналов, DCA, группы мьютов.</p></div>
-    <div class="card"><h3>Канал целиком</h3><p>Преамп, фильтр, гейт, компрессор, четырёхполосный EQ, инсерты, назначения.</p></div>
-    <div class="card"><h3>Посылы</h3><p>По каналу и по шине, включая матрицы. Видно, куда и сколько уходит.</p></div>
-    <div class="card"><h3>Эффекты</h3><p>Тип слота, параметры, уровни посыла и возврата, графический EQ.</p></div>
-    <div class="card"><h3>Анализатор</h3><p>С пульта или с микрофона планшета. График и спектрограмма доступны в EQ.</p></div>
-    <div class="card"><h3>Сцены</h3><p>Сохранение и загрузка на пульте, плюс локальные снимки состояния.</p></div>
-    <div class="card"><h3>Проигрыватель фонограмм</h3><p>Плеер на компьютере, которым управляют с того же планшета по той же сети.</p></div>
-  </div>
-</section>
-
-<section id="install">
-  <h2>Установка</h2>
-  <p class="muted">Приложения нет в Google Play, поэтому ставится файлом.</p>
-  <ol>
-    <li>Скачайте <a href="https://github.com/Agarodt/sovietstation-x/releases/download/1.6/SovietStationXQ-1.6.1.apk">SovietStationXQ-1.6.1.apk</a>.</li>
-    <li>Откройте файл. Android спросит разрешение ставить приложения из этого источника — разрешите.</li>
-    <li>Установите XQ поверх SovietStation X. Android сохранит настройки и сцены.</li>
-  </ol>
-</section>
-
-<section id="players">
-  <h2>Проигрыватель фонограмм</h2>
-  <p class="muted">
-    Отдельный плеер для компьютера, телефона или планшета — плейлист, транспорт, перемотка, громкость.
-    Управлять им можно из SovietStation с того же экрана, где пульт: вкладка
-    «ПЛЕЕР» находит устройство с плеером в сети. Удобно, когда ноутбук с фонограммами стоит
-    на сцене, а вы за пультом в зале.
-  </p>
-  <p class="muted">
-    Устройство с плеером и SovietStation должны быть в одной локальной сети.
-    Подойдёт та же сеть, к которой подключён пульт; отдельная сеть и интернет не нужны.
-  </p>
-  <p class="muted">
-    Выберите рабочую папку в плеере. Из вкладки «Плеер» в SovietStation XQ можно переключать плейлисты,
-    создавать подпапки, копировать выбранные треки и заново загружать очередь.
-    <a href="https://github.com/Agarodt/sovietstation-x/releases/download/1.6/SovietStationXQ-1.6.1.apk">Скачать SovietStation XQ 1.6.1</a>.
-  </p>
-
-  <div class="cards">
-    <div class="card">
-      <h3>Windows 10 / 11</h3>
-      <p>
-        Архив: <code>SovietStationPlayer.exe</code> и <code>firewall.cmd</code>.
-        Распакуйте архив и запустите exe. Нажмите «Рабочая папка», чтобы выбрать папку с плейлистами.
-      </p>
-      <a class="dl" href="https://github.com/Agarodt/sovietstation-x/releases/download/1.5/SovietStationPlayer-1.11.2-win.zip">Скачать для Windows · 1.11.2</a>
+  <div class="visual">
+   <svg viewBox="0 0 640 460" class="orbit" aria-hidden="true">
+    <g fill="none" stroke="currentColor" transform="rotate(-28 319 223)">
+     <ellipse cx="319" cy="223" rx="366" ry="127"/><ellipse opacity=".38" cx="319" cy="223" rx="393" ry="151"/>
+     <path d="M-47 211v24m-12-12h24M686 211v24m-12-12h24"/>
+    </g>
+    <path fill="#ed8566" d="m610 32 4.8 12.5 13.2.5-10.6 8.1 3.8 13.1-11.2-7.9-11.2 7.9 3.8-13.1L592 45l13.2-.5z"/>
+   </svg>
+   <figure>
+    <div class="view" role="group" aria-label="Снимки экрана приложения">
+     <button type="button" aria-pressed="true" data-shot="mix">Микшер</button>
+     <button type="button" aria-pressed="false" data-shot="gain">Gain</button>
+     <button type="button" aria-pressed="false" data-shot="player">Плеер</button>
+     <span aria-hidden="true" class="vents"></span>
     </div>
-    <div class="card">
-      <h3>macOS</h3>
-      <p>
-        Архив с приложением <code>SOVIETSTATION.app</code> внутри. Распакуйте и положите в «Программы».
-        macOS&nbsp;11 и новее, Apple Silicon и Intel.
-        Нажмите «Рабочая папка», чтобы выбрать папку с плейлистами.
-      </p>
-      <a class="dl" href="https://github.com/Agarodt/sovietstation-x/releases/download/1.5/SovietStationPlayer-1.11.3-mac.zip">Скачать для macOS · 1.11.3</a>
+    <div class="screens" aria-live="polite">
+     <img id="mix" width="1100" height="820" src="assets/mix.png" alt="Восемь каналов микшера с фейдерами, метрами и метками мьют-групп">
+     <img id="gain" hidden width="1100" height="820" src="assets/gain.png" alt="Слой GAIN с усилением входов в децибелах">
+     <img id="player" hidden width="1100" height="820" src="assets/player.png" alt="Плеер с поиском по очереди, подготовкой следующего трека и кнопкой CUE">
     </div>
-    <div class="card">
-      <h3>Android</h3>
-      <p>Отдельный плеер для фонограмм на телефоне или планшете.</p>
-      <a class="dl" href="https://github.com/Agarodt/sovietstation-x/releases/download/1.5/SovietStationPlayer-1.11-android.apk">Скачать плеер для Android · 1.11</a>
-    </div>
+   </figure>
   </div>
-
-  <p class="muted">Соедините аудиовыход устройства с плеером с входом пульта или акустикой.
-    По Wi-Fi передаются команды управления; музыку воспроизводит устройство с плеером.</p>
-
-  <h4>Первый запуск · Windows</h4>
-  <p class="muted">
-    <b>SmartScreen</b> скажет «Windows защитила ваш компьютер» — у файла нет платной
-    подписи. «Подробнее» → «Выполнить в любом случае».<br>
-    <b>Брандмауэр</b> спросит, пускать ли плеер в сеть. Разрешите обязательно для
-    частных сетей, а если Windows считает сеть пульта общедоступной — то и для них.
-    Без этого планшет плеер не увидит. Окно закрыли не глядя — запустите
-    <code>firewall.cmd</code> из архива, он откроет нужные порты.
-  </p>
-
-  <h4>Первый запуск · macOS</h4>
-  <p class="muted">
-    Приложение не подписано сертификатом Apple, поэтому macOS откажется его открыть.
-    Привычный приём «правый клик → Открыть» Apple убрала начиная с macOS&nbsp;Sequoia.
-    Сейчас так: попробуйте открыть приложение, получите отказ, затем откройте
-    <b>Системные настройки → Конфиденциальность и безопасность</b>, пролистайте вниз —
-    там появится кнопка <b>«Всё равно открыть»</b>. Подтвердите паролем. Один раз.
-  </p>
-
-  <p class="formats">
-    Форматы: mp3, m4a/aac, wav (включая 24 и 32 бита), flac, alac, wma, aiff.
-    Закрыли окно плеера — плеер остановлен.
-  </p>
-</section>
-
-<section>
-  <h2>Если приложение закрылось</h2>
-  <p class="muted">
-    Отчёт о сбое пишется сам. Запустите приложение снова — на первом экране будет
-    красная панель «Прошлый запуск завершился сбоем». Нажмите «Отправить отчёт»
-    или просто снимите скриншот и пришлите в
-    <a href="https://github.com/Agarodt/sovietstation-x/issues">Issues</a>.
-  </p>
-  <p class="note">
-    В отчёте только техническая часть: версия Android, место в коде, строка ошибки.
-    Ни настроек, ни имён каналов, ни адресов там нет.
-  </p>
-</section>
-
-<section>
-  <h2>Про данные</h2>
-  <p class="muted">
-    Приложение разговаривает только с пультом в вашей локальной сети и, если вы его
-    включите, с плеером на вашем компьютере. Наружу не уходит ничего: аналитики нет,
-    аккаунтов нет, в интернет оно не ходит вовсе. Микрофон спрашивается только когда
-    вы сами переключаете анализатор на микрофон планшета — звук никуда не пишется
-    и не отправляется.
-  </p>
-</section>
-
-<section>
-  <h2>Честно о состоянии</h2>
-  <p class="muted">
-    Это рабочий инструмент, которым пользуются на концертах, но пишет его один
-    человек, и проверить все модели на живом железе невозможно. Перед первым
-    выступлением прогоните приложение на своём пульте в спокойной обстановке.
-  </p>
-</section>
-
-<section>
-  <h2>Поддержать проект</h2>
-  <div class="support">
-    <p>
-      SovietStation бесплатна и останется такой. Если приложение выручило вас на
-      концерте или в студии, можно поддержать разработку — это помогает находить
-      время на исправления и новые функции.
-    </p>
-    <a class="donate" href="https://pay.cloudtips.ru/p/7edfaa87" target="_blank" rel="noopener">♥ Поддержать через CloudTips</a>
-  </div>
-</section>
-
-<footer>
-  SovietStation XQ · <a href="https://pay.cloudtips.ru/p/7edfaa87">поддержать</a> · <a href="https://github.com/Agarodt/sovietstation-x/releases">все версии</a> · <a href="https://github.com/Agarodt/sovietstation-x/issues">сообщить о проблеме</a>
-</footer>
-
+ </div>
 </div>
+<section id="updates" class="wrap">
+ <div class="sectiontitle"><h2>Что нового в версии&nbsp;6</h2><a class="arrow" href="https://github.com/Agarodt/sovietstation-x/releases/tag/6.0">Описание релиза <svg class="ic" aria-hidden="true"><use href="#next"/></svg></a></div>
+ <div class="news">
+  <article><span>01</span><h3>Три новые серии</h3><p>Добавили Soundcraft Ui, Allen &amp; Heath CQ и Behringer WING. Полная версия Android теперь поддерживает шесть семейств пультов.</p></article>
+  <article><span>02</span><h3>iPhone и iPad</h3><p>Запустите шлюз на Mac или ПК и отсканируйте QR-код. Микшер и плеер откроются прямо в браузере.</p></article>
+  <article><span>03</span><h3>MIDI Learn</h3><p>Назначьте фейдеры, мьюты и кнопки плеера на команды из QLab, Logic Pro, другой DAW или с MIDI-контроллера.</p></article>
+  <article><span>04</span><h3>Плеер и CUE</h3><p>Найдите трек в очереди и подготовьте его через CUE. Плеер показывает, сколько времени осталось до конца трека. На совместимых пультах доступен USB-плеер.</p></article>
+  <article><span>05</span><h3>Слой GAIN</h3><p>Регулируйте усиление входов фейдерами. На полосах микшера видны стереопары и номера мьют-групп. Приложение запоминает последний пульт.</p></article>
+  <article><span>06</span><h3>Фидбэкскан</h3><p>Смотрите частоты резонансов в истории. В настройках входа выберите автосрез, снижение уровня или мьют. Защита экспериментальная.</p></article>
+ </div>
+</section>
+<section id="models" class="wrap">
+ <div class="sectiontitle"><h2>Поддерживаемые пульты</h2><span class="eyebrow">Android · полная версия</span></div>
+ <table>
+ <thead><tr><th>Семейство</th><th>Модели</th></tr></thead>
+ <tbody>
+  <tr><th scope="row">Soundcraft Ui <b>Новое</b></th><td>Ui12, Ui16, Ui24R</td></tr>
+  <tr><th scope="row">Allen &amp; Heath CQ <b>Новое</b></th><td>CQ-12T, CQ-18T, CQ-20B</td></tr>
+  <tr><th scope="row">Behringer WING <b>Новое</b></th><td>WING, WING Compact, WING Rack</td></tr>
+  <tr><th scope="row">Behringer X32 / Midas M32</th><td>X32, Compact, Producer, Rack, Core, M32, M32R, M32C, M32 LIVE, M32R LIVE</td></tr>
+  <tr><th scope="row">Behringer X Air / Midas MR</th><td>X18, XR12, XR16, XR18, MR12, MR18</td></tr>
+  <tr><th scope="row">Allen &amp; Heath Qu Classic</th><td>Qu-16, Qu-24, Qu-32, Qu-Pac, Qu-SB</td></tr>
+ </tbody></table>
+ <p class="note">Набор функций зависит от модели, прошивки и платформы. Перед первым выступлением проверьте свой пульт на репетиции.</p>
+ <details><summary>Возможности микшера и особенности пультов</summary>
+  <p>Фейдеры, соло, панорама, мьют-группы, DCA, преамп, фильтры, эквалайзер, динамическая обработка, посылы, возвраты FX и пользовательские слои. Для анализа спектра можно использовать микрофон устройства или RTA совместимого пульта.</p>
+  <ul>
+   <li><strong>Ui24R.</strong> Спектр в EQ, de-esser, выходной GEQ, четыре слота Lexicon, таблица маршрутизации, Snapshots и Cues.</li>
+   <li><strong>CQ-20B.</strong> Метры, RTA, EQ с HPF и Bell/Shelf, гейт, компрессор, выходной GEQ и FX.</li>
+   <li><strong>WING.</strong> Четыре MAIN, матрицы, 16 слотов FX, патч MAIN/ALT и входные фильтры. Вызывайте сцены из открытого шоу или экспортируйте <code>.snap</code> для переноса на пульт через USB.</li>
+   <li><strong>Qu Classic.</strong> На Qu-16 проверен USB-патч в обе стороны. На Qu-24 можно менять назначения dSNAKE IN и OUT.</li>
+   <li><strong>X32 / M32.</strong> На слое GAIN для AUX IN 1–8 доступен цифровой Trim.</li>
+   <li><strong>Фидбэкскан.</strong> Сканер общий, защиту назначают на конкретные входы. Для автосреза на WING нужен стандартный EQ. У Ui12, Ui16, CQ-12T и CQ-18T нет автосреза и RTA с пульта.</li>
+  </ul>
+ </details>
+</section>
+<section class="wrap" id="players">
+ <div class="sectiontitle"><h2>Плееры и шлюз</h2></div>
+ <p class="desc">На компьютере микшер, шлюз и Wi-Fi-плеер собраны в одном приложении. Чтобы управлять звуком с iPhone или iPad, установите программу на Mac или ПК в сети пульта.</p>
+ <div class="downloads">
+  <article><h3>macOS</h3><p>macOS 12 и новее, Intel и Apple Silicon. Перенесите <code>SOVIETSTATION.app</code> из архива в «Программы».</p><a class="secondary" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.0/SovietStation-6-macOS.zip"><svg class="ic" aria-hidden="true"><use href="#download"/></svg>macOS · 6.0</a></article>
+  <article><h3>Windows</h3><p>Windows 10 или 11, x64. Распакуйте всю папку и откройте <code>SovietStation.exe</code>. Оставьте вложенные папки рядом с ним.</p><a class="secondary" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.0/SovietStation-6-Windows.zip"><svg class="ic" aria-hidden="true"><use href="#download"/></svg>Windows · 6.0</a></article>
+  <article><h3>Android-плеер</h3><p>Отдельный плеер для фонограмм на втором телефоне или планшете. Управляйте очередью с устройства, где установлен микшер.</p><a class="secondary" href="https://github.com/Agarodt/sovietstation-x/releases/download/1.5/SovietStationPlayer-1.11-android.apk"><svg class="ic" aria-hidden="true"><use href="#download"/></svg>Плеер · 1.11</a></article>
+ </div>
+ <div class="guide" id="apple">
+  <h3>Как подключить iPhone и iPad</h3>
+  <ol>
+   <li>Подключите пульт, компьютер и iPhone или iPad к одной локальной сети. Интернет для управления не требуется.</li>
+   <li>На компьютере откройте SovietStation и выберите «Шлюз для Apple». Укажите модель и найдите пульт в сети или введите его IP-адрес.</li>
+   <li>Отсканируйте QR-код с экрана компьютера камерой iPhone или iPad и откройте ссылку в Safari. Оставьте приложение на компьютере запущенным.</li>
+  </ol>
+  <p>Чтобы открывать микшер с иконки без панели Safari, выберите «Поделиться» → «На экран „Домой“».</p>
+ </div>
+ <details><summary>Как запустить фонограммы с телефона</summary>
+  <p>Соедините аудиовыход устройства с музыкой со входом пульта. Запустите плеер на этом устройстве и выберите рабочую папку. Её подпапки появятся в списке плейлистов.</p>
+  <p>В SovietStation откройте «Плеер», запустите поиск и выберите нужное устройство в той же сети. Если поиск его не нашёл, укажите IP-адрес вручную. По Wi-Fi передаются команды, а музыка звучит с устройства, где лежат файлы.</p>
+  <p>Можно изменить порядок треков или убрать их из очереди, сохранив файлы в папке. Для восстановления списка загрузите плейлист заново. В меню режимов доступны кроссфейд, автопереход и перемешивание.</p>
+ </details>
+ <details><summary>Как управлять встроенным USB-плеером</summary><p>Вставьте флешку в совместимый пульт. В SovietStation выберите USB-плеер пульта, найдите трек и подтвердите запуск. Доступ к списку файлов и транспорт зависят от модели. Поддерживаются Soundcraft Ui, X32 / M32, XR12, XR16, MR12 и Qu Classic.</p></details>
+ <details><summary>Как назначить MIDI-команду</summary><p>В шлюзе откройте «Экран» → MIDI, выберите входной порт и подключите его. Укажите действие и канал, нажмите MIDI Learn и отправьте команду с внешнего контроллера или MIDI-дорожки. Например, в Logic Pro можно связать CC20 с фейдером CH 01.</p></details>
+</section>
+<section id="install" class="wrap">
+ <div class="sectiontitle"><h2>Установка и обновление</h2><a class="arrow" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.0/SHA256SUMS.txt">Контрольные суммы SHA-256</a></div>
+ <div class="instructions">
+  <div><h3>Android 7.0 и новее</h3>
+   <ol><li>Скачайте <a href="https://github.com/Agarodt/sovietstation-x/releases/download/6.0/SovietStation-6-Android.apk">полную версию SovietStation 6</a> и откройте APK. Если Android запросит разрешение на установку из этого источника, подтвердите его для своего браузера или файлового менеджера.</li>
+   <li>Подключите телефон или планшет к сети пульта. Выберите модель и найдите пульт или введите его IP-адрес. Изучить интерфейс можно в режиме «Без пульта».</li></ol>
+  </div>
+  <div id="xq"><h3>Если у вас XQ 1.6.1</h3>
+   <p>Для всех шести семейств установите полную версию рядом с XQ. Настройки и локальные сцены останутся в XQ и автоматически не перенесутся. Сохраните старое приложение.</p>
+   <p>Чтобы обновиться поверх XQ с сохранением данных, выберите XQ 6. В этой редакции доступны X32 / M32, X Air / MR и Qu Classic.</p>
+   <a class="arrow" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.0/SovietStation-6-XQ.apk">Скачать обновление XQ 6 <svg class="ic" aria-hidden="true"><use href="#next"/></svg></a>
+  </div>
+ </div>
+ <details><summary>Первый запуск на компьютере</summary>
+  <p><strong>macOS.</strong> Приложение распространяется вне App Store. Если после первого запуска macOS запрашивает подтверждение, проверьте источник и контрольную сумму файла. Действия для загруженного приложения доступны в «Системных настройках» → «Конфиденциальность и безопасность».</p>
+  <p><strong>Windows.</strong> Программа запускается из распакованного каталога. Для связи с телефоном у приложения должен быть доступ к вашей локальной сети. Если смартфон не видит компьютер, проверьте настройки брандмауэра для доверенной сети и изоляцию клиентов на роутере.</p>
+ </details>
+ <details><summary>Нет подключения или приложение закрылось</summary>
+  <p>Проверьте сеть пульта, IP-адрес и доступ к локальной сети. Если включён VPN, проверьте, доступен ли через него пульт.</p>
+  <p>Если при следующем запуске появится панель «Прошлый запуск завершился сбоем», нажмите «Отправить отчёт». В <a href="https://github.com/Agarodt/sovietstation-x/issues">сообщении об ошибке</a> укажите модель пульта, устройство, версию приложения и действия перед сбоем. Скройте личные данные и адреса на снимках экрана.</p>
+ </details>
+ <details><summary>Локальная сеть и микрофон</summary>
+  <p>Для управления пультом не нужны подписка, аккаунт и интернет. Подключение к пульту и плееру работает по локальной сети. Доступ к микрофону используется для анализа спектра при выборе микрофона в качестве источника. Открывайте шлюз только в доверенной сети и не публикуйте QR-код сессии.</p>
+ </details>
+ <details><summary>Предыдущие обновления и версии</summary>
+  <p>В <a href="https://github.com/Agarodt/sovietstation-x/releases/tag/1.6">SovietStation XQ 1.6.1</a> появились восемь полос на экране телефона, подписи параметров FX на X32 и X Air, управление плейлистами и режимами воспроизведения. В плеерах появились рабочие папки и кроссфейд.</p>
+  <p><a href="https://github.com/Agarodt/sovietstation-x/releases/tag/1.5">Предыдущие отдельные плееры</a> · <a href="https://github.com/Agarodt/sovietstation-x/releases">Все релизы</a></p>
+ </details>
+</section>
+<section id="support" class="wrap">
+ <div><h2>Поддержать проект</h2><p>Приложение бесплатно. Ваша поддержка помогает тестировать новые пульты и выпускать обновления.</p></div>
+ <a class="tip" href="https://pay.cloudtips.ru/p/7edfaa87" rel="noopener" target="_blank"><svg class="ic" aria-hidden="true"><use href="#heart"/></svg>Поддержать через CloudTips</a>
+</section>
+</main>
+<footer class="wrap">
+ <a class="wordmark" href="#top"><img src="icon.png?v=6" width="52" height="52" alt="">SovietStation 6</a>
+ <a href="https://github.com/Agarodt/sovietstation-x/releases">Все релизы</a>
+ <a href="https://github.com/Agarodt/sovietstation-x/issues">Сообщить о проблеме</a>
+ <a href="https://github.com/Agarodt/sovietstation-x">GitHub</a>
+</footer>
+<script>
+const tabs = document.querySelectorAll('[data-shot]');
+for (const tab of tabs) tab.addEventListener('click', () => {
+  for (const item of tabs) {
+    item.setAttribute('aria-pressed', String(item === tab));
+    document.getElementById(item.dataset.shot).hidden = item !== tab;
+  }
+});
+</script>
 </body>
 </html>
