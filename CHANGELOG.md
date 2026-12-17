@@ -2,6 +2,12 @@
 
 [Загрузки и установка](https://agarodt.github.io/sovietstation-x/) · [Все релизы](https://github.com/Agarodt/sovietstation-x/releases)
 
+## [6.0.2 · 17 декабря 2026](https://github.com/Agarodt/sovietstation-x/releases/tag/6.0.2)
+
+- На Soundcraft Ui12 и Ui16 добавили RTA с пульта в EQ и GEQ и загрузку сохранённых снимков из выбранного шоу. Перед вызовом приложение просит подтверждение.
+- Для Allen & Heath CQ-12T и CQ-18T добавили входную обработку, метры, RTA, выходной GEQ и выбор источников для входов и пар USB. При несовпадении модели или структуры состояния приложение блокирует запись параметров обработки.
+- На физических Ui12, Ui16, CQ-12T и CQ-18T эти функции ещё предстоит проверить. Перед выступлением проверьте их на репетиции.
+
 ## [6.0 · SovietStation 6](https://github.com/Agarodt/sovietstation-x/releases/tag/6.0)
 
 ### Обновление для Mac и Windows · 17 декабря 2026
