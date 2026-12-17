@@ -11,8 +11,8 @@
 | Платформа | Файл | Назначение |
 | --- | --- | --- |
 | Android 7.0+ | **[SovietStation 6](https://github.com/Agarodt/sovietstation-x/releases/download/6.0/SovietStation-6-Android.apk)** | Полная версия для всех шести семейств |
-| macOS 12+, Apple Silicon и Intel | [Архив для Mac](https://github.com/Agarodt/sovietstation-x/releases/download/6.0/SovietStation-6-macOS.zip) | Микшер, шлюз, MIDI и плеер |
-| Windows 10 / 11, x64 | [Архив для Windows](https://github.com/Agarodt/sovietstation-x/releases/download/6.0/SovietStation-6-Windows.zip) | Микшер, шлюз, MIDI и плеер |
+| macOS 12+, Apple Silicon и Intel | [Архив для Mac](https://github.com/Agarodt/sovietstation-x/releases/download/6.0/SovietStation-6-macOS.zip) | Консоль, MIDI и Wi-Fi-плеер |
+| Windows 10 / 11, x64 | [Архив для Windows](https://github.com/Agarodt/sovietstation-x/releases/download/6.0/SovietStation-6-Windows.zip) | Консоль, MIDI и Wi-Fi-плеер |
 | Android с установленной XQ 1.6.1 | [Обновление XQ 6](https://github.com/Agarodt/sovietstation-x/releases/download/6.0/SovietStation-6-XQ.apk) | Установка поверх XQ. Три семейства — X32 / M32, X Air / MR и Qu Classic |
 | Второе Android-устройство | [SovietStation Player 1.11](https://github.com/Agarodt/sovietstation-x/releases/download/1.5/SovietStationPlayer-1.11-android.apk) | Отдельный проигрыватель фонограмм |
 
@@ -41,13 +41,13 @@
 
 ### iPhone и iPad
 
-Запустите «Шлюз для Apple» на компьютере и выберите пульт. Камерой телефона или планшета отсканируйте QR-код и откройте ссылку в Safari. Компьютер должен оставаться включённым с запущенным шлюзом. [Инструкция](https://agarodt.github.io/sovietstation-x/#apple).
+В SovietStation на компьютере откройте **«Консоль» → «Подключение и QR-код»**. Выберите модель и подключитесь к пульту. Отсканируйте QR-код камерой iPhone или iPad и откройте ссылку в Safari. Оставьте приложение на компьютере запущенным. [Инструкция](https://agarodt.github.io/sovietstation-x/#apple).
 
 ### Плеер и MIDI
 
 Выберите рабочую папку на устройстве с музыкой. Каждая подпапка доступна как плейлист. Очередь можно редактировать без удаления файлов. Для подготовки следующего трека используйте CUE. Музыка звучит с устройства, на котором находятся треки. Подключите его аудиовыход к пульту. На телефоне откройте «Плеер» и выберите устройство в сети.
 
-Для управления с MIDI-контроллера или из DAW откройте на компьютере «Экран» → MIDI. Выберите порт и действие, нажмите MIDI Learn и отправьте команду. [Инструкции по плееру и MIDI](https://agarodt.github.io/sovietstation-x/#players).
+На компьютере нажмите **MIDI** на верхней панели консоли или плеера. Выберите входной порт и нажмите «Подключить». Укажите действие и при необходимости канал, нажмите MIDI Learn и отправьте команду с контроллера или из DAW. [Инструкции по плееру и MIDI](https://agarodt.github.io/sovietstation-x/#players).
 
 ### Фидбэкскан и антифидбэк
 

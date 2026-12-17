@@ -28,7 +28,7 @@
 <header class="wrap">
  <a class="wordmark" href="#top"><img src="icon.png?v=6" width="64" height="64" alt="">SovietStation</a>
  <nav aria-label="По странице">
-  <a href="#updates">Что нового</a><a href="#models">Пульты</a><a href="#players">Плееры<span> и шлюз</span></a><a href="#install">Инструкция</a>
+  <a href="#updates">Что нового</a><a href="#models">Пульты</a><a href="#players">Консоль<span> и плееры</span></a><a href="#install">Инструкция</a>
  </nav>
  <a class="tip" href="https://pay.cloudtips.ru/p/7edfaa87" rel="noopener" target="_blank"><svg class="ic" aria-hidden="true"><use href="#heart"/></svg>Поддержать</a>
 </header>
@@ -57,15 +57,15 @@
    </svg>
    <figure>
     <div class="view" role="group" aria-label="Снимки экрана приложения">
-     <button type="button" aria-pressed="true" data-shot="mix">Микшер</button>
+     <button type="button" aria-pressed="true" data-shot="mix">Консоль</button>
      <button type="button" aria-pressed="false" data-shot="gain">Gain</button>
      <button type="button" aria-pressed="false" data-shot="player">Плеер</button>
      <span aria-hidden="true" class="vents"></span>
     </div>
     <div class="screens" aria-live="polite">
-     <img id="mix" width="1100" height="820" src="assets/mix.png" alt="Восемь каналов микшера с фейдерами, метрами и метками мьют-групп">
-     <img id="gain" hidden width="1100" height="820" src="assets/gain.png" alt="Слой GAIN с усилением входов в децибелах">
-     <img id="player" hidden width="1100" height="820" src="assets/player.png" alt="Плеер с поиском по очереди, подготовкой следующего трека и кнопкой CUE">
+     <img id="mix" width="1100" height="820" src="assets/mix.png?v=6-midi" alt="Консоль с кнопкой MIDI вверху и восемью каналами микшера">
+     <img id="gain" hidden width="1100" height="820" src="assets/gain.png?v=6-midi" alt="Слой GAIN с усилением входов в децибелах">
+     <img id="player" hidden width="1100" height="820" src="assets/player.png?v=6-midi" alt="Плеер с кнопками «Консоль» и MIDI, очередью треков и CUE">
     </div>
    </figure>
   </div>
@@ -75,8 +75,8 @@
  <div class="sectiontitle"><h2>Что нового в версии&nbsp;6</h2><a class="arrow" href="https://github.com/Agarodt/sovietstation-x/releases/tag/6.0">Описание релиза <svg class="ic" aria-hidden="true"><use href="#next"/></svg></a></div>
  <div class="news">
   <article><span>01</span><h3>Три новые серии</h3><p>Добавили Soundcraft Ui, Allen &amp; Heath CQ и Behringer WING. Полная версия Android теперь поддерживает шесть семейств пультов.</p></article>
-  <article><span>02</span><h3>iPhone и iPad</h3><p>Запустите шлюз на Mac или ПК и отсканируйте QR-код. Микшер и плеер откроются прямо в браузере.</p></article>
-  <article><span>03</span><h3>MIDI Learn</h3><p>Назначьте фейдеры, мьюты и кнопки плеера на команды из QLab, Logic Pro, другой DAW или с MIDI-контроллера.</p></article>
+  <article><span>02</span><h3>iPhone и iPad</h3><p>На компьютере откройте «Консоль» и подключитесь к пульту. Отсканируйте QR-код, чтобы открыть микшер и плеер в Safari.</p></article>
+  <article><span>03</span><h3>MIDI Learn</h3><p>Кнопку MIDI вынесли на верхнюю панель консоли и плеера. Управляйте фейдерами, мьютами и фонограммами из Logic Pro, QLab или с MIDI-контроллера.</p></article>
   <article><span>04</span><h3>Плеер и CUE</h3><p>Найдите трек в очереди и подготовьте его через CUE. Плеер показывает, сколько времени осталось до конца трека. На совместимых пультах доступен USB-плеер.</p></article>
   <article><span>05</span><h3>Слой GAIN</h3><p>Регулируйте усиление входов фейдерами. На полосах микшера видны стереопары и номера мьют-групп. Приложение запоминает последний пульт.</p></article>
   <article><span>06</span><h3>Фидбэкскан</h3><p>Смотрите частоты резонансов в истории. В настройках входа выберите автосрез, снижение уровня или мьют. Защита экспериментальная.</p></article>
@@ -108,8 +108,8 @@
  </details>
 </section>
 <section class="wrap" id="players">
- <div class="sectiontitle"><h2>Плееры и шлюз</h2></div>
- <p class="desc">На компьютере микшер, шлюз и Wi-Fi-плеер собраны в одном приложении. Чтобы управлять звуком с iPhone или iPad, установите программу на Mac или ПК в сети пульта.</p>
+ <div class="sectiontitle"><h2>Консоль и плееры</h2></div>
+ <p class="desc">В приложении для Mac и Windows раздел «Шлюз для Apple» теперь называется «Консоль». Управляйте пультом с компьютера или подключите iPhone или iPad по QR-коду. Из консоли можно перейти в Wi-Fi-плеер одной кнопкой.</p>
  <div class="downloads">
   <article><h3>macOS</h3><p>macOS 12 и новее, Intel и Apple Silicon. Перенесите <code>SOVIETSTATION.app</code> из архива в «Программы».</p><a class="secondary" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.0/SovietStation-6-macOS.zip"><svg class="ic" aria-hidden="true"><use href="#download"/></svg>macOS · 6.0</a></article>
   <article><h3>Windows</h3><p>Windows 10 или 11, x64. Распакуйте всю папку и откройте <code>SovietStation.exe</code>. Оставьте вложенные папки рядом с ним.</p><a class="secondary" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.0/SovietStation-6-Windows.zip"><svg class="ic" aria-hidden="true"><use href="#download"/></svg>Windows · 6.0</a></article>
@@ -119,7 +119,7 @@
   <h3>Как подключить iPhone и iPad</h3>
   <ol>
    <li>Подключите пульт, компьютер и iPhone или iPad к одной локальной сети. Интернет для управления не требуется.</li>
-   <li>На компьютере откройте SovietStation и выберите «Шлюз для Apple». Укажите модель и найдите пульт в сети или введите его IP-адрес.</li>
+   <li>На компьютере откройте SovietStation → «Консоль» → «Подключение и QR-код». Выберите модель и найдите пульт в сети или введите его IP-адрес.</li>
    <li>Отсканируйте QR-код с экрана компьютера камерой iPhone или iPad и откройте ссылку в Safari. Оставьте приложение на компьютере запущенным.</li>
   </ol>
   <p>Чтобы открывать микшер с иконки без панели Safari, выберите «Поделиться» → «На экран „Домой“».</p>
@@ -130,7 +130,7 @@
   <p>Можно изменить порядок треков или убрать их из очереди, сохранив файлы в папке. Для восстановления списка загрузите плейлист заново. В меню режимов доступны кроссфейд, автопереход и перемешивание.</p>
  </details>
  <details><summary>Как управлять встроенным USB-плеером</summary><p>Вставьте флешку в совместимый пульт. В SovietStation выберите USB-плеер пульта, найдите трек и подтвердите запуск. Доступ к списку файлов и транспорт зависят от модели. Поддерживаются Soundcraft Ui, X32 / M32, XR12, XR16, MR12 и Qu Classic.</p></details>
- <details><summary>Как назначить MIDI-команду</summary><p>В шлюзе откройте «Экран» → MIDI, выберите входной порт и подключите его. Укажите действие и канал, нажмите MIDI Learn и отправьте команду с внешнего контроллера или MIDI-дорожки. Например, в Logic Pro можно связать CC20 с фейдером CH 01.</p></details>
+ <details><summary>Как назначить MIDI-команду</summary><p>На компьютере откройте «Консоль» или «Плеер» и нажмите <strong>MIDI</strong> на верхней панели. Выберите входной порт и нажмите «Подключить».</p><p>Выберите действие и, если нужно, канал. Нажмите MIDI Learn и отправьте команду с контроллера или MIDI-дорожки. Например, в Logic Pro можно связать CC20 с фейдером CH 01.</p></details>
 </section>
 <section id="install" class="wrap">
  <div class="sectiontitle"><h2>Установка и обновление</h2><a class="arrow" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.0/SHA256SUMS.txt">Контрольные суммы SHA-256</a></div>
@@ -154,7 +154,7 @@
   <p>Если при следующем запуске появится панель «Прошлый запуск завершился сбоем», нажмите «Отправить отчёт». В <a href="https://github.com/Agarodt/sovietstation-x/issues">сообщении об ошибке</a> укажите модель пульта, устройство, версию приложения и действия перед сбоем. Скройте личные данные и адреса на снимках экрана.</p>
  </details>
  <details><summary>Локальная сеть и микрофон</summary>
-  <p>Для управления пультом не нужны подписка, аккаунт и интернет. Подключение к пульту и плееру работает по локальной сети. Доступ к микрофону используется для анализа спектра при выборе микрофона в качестве источника. Открывайте шлюз только в доверенной сети и не публикуйте QR-код сессии.</p>
+  <p>Для управления пультом не нужны подписка, аккаунт и интернет. Подключение к пульту и плееру работает по локальной сети. Доступ к микрофону используется для анализа спектра при выборе микрофона в качестве источника. Подключайте устройства только в доверенной сети и не публикуйте QR-код сессии.</p>
  </details>
  <details><summary>Предыдущие обновления и версии</summary>
   <p>В <a href="https://github.com/Agarodt/sovietstation-x/releases/tag/1.6">SovietStation XQ 1.6.1</a> появились восемь полос на экране телефона, подписи параметров FX на X32 и X Air, управление плейлистами и режимами воспроизведения. В плеерах появились рабочие папки и кроссфейд.</p>
