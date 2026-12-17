@@ -40,11 +40,11 @@
    <h1>SovietStation <em>6</em></h1>
    <p>Управляйте пультом из зала, запускайте фонограммы и автоматизируйте микс по&nbsp;MIDI. Всё в одной локальной сети.</p>
    <div class="platforms">
-    <a class="primary" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.0.3/SovietStation-6.0.3-Android.apk"><svg class="ic" aria-hidden="true"><use href="#download"/></svg>Скачать для Android</a>
-    <a class="secondary" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.0.3/SovietStation-6.0.3-macOS.zip"><svg class="ic" aria-hidden="true"><use href="#download"/></svg>macOS</a>
-    <a class="secondary" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.0.3/SovietStation-6.0.3-Windows.zip"><svg class="ic" aria-hidden="true"><use href="#download"/></svg>Windows</a>
+    <a class="primary" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.0.4/SovietStation-6.0.4-Android.apk"><svg class="ic" aria-hidden="true"><use href="#download"/></svg>Скачать для Android</a>
+    <a class="secondary" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.0.4/SovietStation-6.0.4-macOS.zip"><svg class="ic" aria-hidden="true"><use href="#download"/></svg>macOS</a>
+    <a class="secondary" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.0.4/SovietStation-6.0.4-Windows.zip"><svg class="ic" aria-hidden="true"><use href="#download"/></svg>Windows</a>
    </div>
-   <p class="fine"><span>Бесплатно · </span>6.0.3 · Android 7.0+ · macOS 12+ · Windows x64</p>
+   <p class="fine"><span>Бесплатно · </span>6.0.4 · Android 7.0+ · macOS 12+ · Windows x64</p>
    <div class="jump"><a href="#xq">У меня уже есть XQ</a><i></i><a href="#apple">Как подключить iPhone и iPad</a></div>
   </div>
   <div class="visual">
@@ -72,8 +72,8 @@
  </div>
 </div>
 <section id="updates" class="wrap">
- <div class="sectiontitle"><h2>Что нового в версии&nbsp;6</h2><a class="arrow" href="https://github.com/Agarodt/sovietstation-x/releases/tag/6.0.3">Описание релиза <svg class="ic" aria-hidden="true"><use href="#next"/></svg></a></div>
- <p class="note"><strong>6.0.3 · 17 декабря.</strong> На Soundcraft Ui12 и Ui16 теперь можно сохранять сцены в активном шоу. На Ui24R появилась библиотека своих пресетов FX. Для XR12, XR16 и MR12 добавили отдельные профили входов и выходов. Новые функции ещё предстоит проверить на физических пультах.</p>
+ <div class="sectiontitle"><h2>Что нового в версии&nbsp;6</h2><a class="arrow" href="https://github.com/Agarodt/sovietstation-x/releases/tag/6.0.4">Описание релиза <svg class="ic" aria-hidden="true"><use href="#next"/></svg></a></div>
+ <p class="note"><strong>6.0.4 · 17 декабря.</strong> Для Soundcraft Ui24R добавили 24 пресета FX, поиск по названию и перенос настроек между Android и веб-версией. <a href="#limitations">Что ещё требует доработки</a></p>
  <div class="news">
   <article><span>01</span><h3>Три новые серии</h3><p>Добавили Soundcraft Ui, Allen &amp; Heath CQ и Behringer WING. Полная версия Android теперь поддерживает шесть семейств пультов.</p></article>
   <article><span>02</span><h3>iPhone и iPad</h3><p>На компьютере откройте «Консоль» и подключитесь к пульту. Отсканируйте QR-код, чтобы открыть микшер и плеер в Safari.</p></article>
@@ -100,7 +100,7 @@
   <p>Фейдеры, соло, панорама, мьют-группы, DCA, преамп, фильтры, эквалайзер, динамическая обработка, посылы, возвраты FX и пользовательские слои. Для анализа спектра можно использовать микрофон устройства или RTA совместимого пульта.</p>
   <ul>
    <li><strong>Ui12 и Ui16.</strong> В EQ и GEQ можно выбрать RTA пульта. В разделе «Сцены» → «На пульте» можно вызвать снимок из выбранного шоу. Для сохранения выберите активное шоу и укажите новое имя или подтвердите перезапись существующего снимка.</li>
-   <li><strong>Ui24R.</strong> Спектр в EQ, de-esser, выходной GEQ, четыре слота Lexicon, таблица маршрутизации, Snapshots и Cues. Свои пресеты FX можно применять в слотах с тем же алгоритмом. Они хранятся на устройстве или в текущем браузере. Заводские пресеты доступны в панели Ui.</li>
+   <li><strong>Ui24R.</strong> Спектр в EQ, de-esser, выходной GEQ, четыре слота Lexicon, таблица маршрутизации, Snapshots и Cues. В «Библиотеке пресетов» есть по шесть настроек для Reverb, Delay, Chorus и Room. Свои настройки можно сохранить в разделе «Мои» и перенести через JSON по одному пресету или всей библиотекой.</li>
    <li><strong>CQ-12T и CQ-18T.</strong> Приложение проверяет модель и формат данных до записи параметров обработки. Если проверка не пройдена, управление обработкой блокируется.</li>
    <li><strong>CQ-20B.</strong> Метры, RTA, EQ с HPF и Bell/Shelf, гейт, компрессор, выходной GEQ и FX.</li>
    <li><strong>WING.</strong> Четыре MAIN, матрицы, 16 слотов FX, патч MAIN/ALT и входные фильтры. Вызывайте сцены из открытого шоу или экспортируйте <code>.snap</code> для переноса на пульт через USB.</li>
@@ -115,8 +115,8 @@
  <div class="sectiontitle"><h2>Консоль и плееры</h2></div>
  <p class="desc">В приложении для Mac и Windows раздел «Шлюз для Apple» теперь называется «Консоль». Управляйте пультом с компьютера или подключите iPhone или iPad по QR-коду. Из консоли можно перейти в Wi-Fi-плеер одной кнопкой.</p>
  <div class="downloads">
-  <article><h3>macOS</h3><p>macOS 12 и новее, Intel и Apple Silicon. Перенесите <code>SOVIETSTATION.app</code> из архива в «Программы».</p><a class="secondary" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.0.3/SovietStation-6.0.3-macOS.zip"><svg class="ic" aria-hidden="true"><use href="#download"/></svg>macOS · 6.0.3</a></article>
-  <article><h3>Windows</h3><p>Windows 10 или 11, x64. Распакуйте всю папку и откройте <code>SovietStation.exe</code>. Оставьте вложенные папки рядом с ним.</p><a class="secondary" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.0.3/SovietStation-6.0.3-Windows.zip"><svg class="ic" aria-hidden="true"><use href="#download"/></svg>Windows · 6.0.3</a></article>
+  <article><h3>macOS</h3><p>macOS 12 и новее, Intel и Apple Silicon. Перенесите <code>SOVIETSTATION.app</code> из архива в «Программы».</p><a class="secondary" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.0.4/SovietStation-6.0.4-macOS.zip"><svg class="ic" aria-hidden="true"><use href="#download"/></svg>macOS · 6.0.4</a></article>
+  <article><h3>Windows</h3><p>Windows 10 или 11, x64. Распакуйте всю папку и откройте <code>SovietStation.exe</code>. Оставьте вложенные папки рядом с ним.</p><a class="secondary" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.0.4/SovietStation-6.0.4-Windows.zip"><svg class="ic" aria-hidden="true"><use href="#download"/></svg>Windows · 6.0.4</a></article>
   <article><h3>Android-плеер</h3><p>Отдельный плеер для фонограмм на втором телефоне или планшете. Управляйте очередью с устройства, где установлен микшер.</p><a class="secondary" href="https://github.com/Agarodt/sovietstation-x/releases/download/1.5/SovietStationPlayer-1.11-android.apk"><svg class="ic" aria-hidden="true"><use href="#download"/></svg>Плеер · 1.11</a></article>
  </div>
  <div class="guide" id="apple">
@@ -137,16 +137,16 @@
  <details><summary>Как назначить MIDI-команду</summary><p>На компьютере откройте «Консоль» или «Плеер» и нажмите <strong>MIDI</strong> на верхней панели. Выберите входной порт и нажмите «Подключить».</p><p>Выберите действие и, если нужно, канал. Нажмите MIDI Learn и отправьте команду с контроллера или MIDI-дорожки. Например, в Logic Pro можно связать CC20 с фейдером CH 01.</p></details>
 </section>
 <section id="install" class="wrap">
- <div class="sectiontitle"><h2>Установка и обновление</h2><a class="arrow" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.0.3/SHA256SUMS.txt">Контрольные суммы SHA-256</a></div>
+ <div class="sectiontitle"><h2>Установка и обновление</h2><a class="arrow" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.0.4/SHA256SUMS.txt">Контрольные суммы SHA-256</a></div>
  <div class="instructions">
   <div><h3>Android 7.0 и новее</h3>
-   <ol><li>Скачайте <a href="https://github.com/Agarodt/sovietstation-x/releases/download/6.0.3/SovietStation-6.0.3-Android.apk">полную версию SovietStation 6</a> и откройте APK. Если Android запросит разрешение на установку из этого источника, подтвердите его для своего браузера или файлового менеджера.</li>
+   <ol><li>Скачайте <a href="https://github.com/Agarodt/sovietstation-x/releases/download/6.0.4/SovietStation-6.0.4-Android.apk">полную версию SovietStation 6</a> и откройте APK. Если Android запросит разрешение на установку из этого источника, подтвердите его для своего браузера или файлового менеджера.</li>
    <li>Подключите телефон или планшет к сети пульта. Выберите модель и найдите пульт или введите его IP-адрес. Изучить интерфейс можно в режиме «Без пульта».</li></ol>
   </div>
   <div id="xq"><h3>Если у вас XQ 1.6.1</h3>
    <p>Для всех шести семейств установите полную версию рядом с XQ. Настройки и локальные сцены останутся в XQ и автоматически не перенесутся. Сохраните старое приложение.</p>
    <p>Чтобы обновиться поверх XQ с сохранением данных, выберите XQ 6. В этой редакции доступны X32 / M32, X Air / MR и Qu Classic.</p>
-   <a class="arrow" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.0.3/SovietStation-6.0.3-XQ.apk">Скачать обновление XQ 6.0.3 <svg class="ic" aria-hidden="true"><use href="#next"/></svg></a>
+   <a class="arrow" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.0.4/SovietStation-6.0.4-XQ.apk">Скачать обновление XQ 6.0.4 <svg class="ic" aria-hidden="true"><use href="#next"/></svg></a>
   </div>
  </div>
  <details><summary>Первый запуск на компьютере</summary>
@@ -164,6 +164,25 @@
   <p>В <a href="https://github.com/Agarodt/sovietstation-x/releases/tag/1.6">SovietStation XQ 1.6.1</a> появились восемь полос на экране телефона, подписи параметров FX на X32 и X Air, управление плейлистами и режимами воспроизведения. В плеерах появились рабочие папки и кроссфейд.</p>
   <p><a href="https://github.com/Agarodt/sovietstation-x/releases/tag/1.5">Предыдущие отдельные плееры</a> · <a href="https://github.com/Agarodt/sovietstation-x/releases">Все релизы</a></p>
  </details>
+</section>
+<section id="limitations" class="wrap" aria-labelledby="limitations-heading">
+ <div class="sectiontitle"><h2 id="limitations-heading">Что ещё требует доработки</h2><span class="eyebrow">Версия 6.0.4</span></div>
+ <div class="instructions">
+  <div>
+   <h3>Ограничения по моделям</h3>
+   <p><strong>Soundcraft Ui24R.</strong> Заводские пресеты Lexicon пока доступны только в штатной панели Ui. В SovietStation можно использовать встроенный банк и свои пресеты.</p>
+   <p><strong>Allen &amp; Heath CQ.</strong> Сохранить новую сцену в память пульта из SovietStation пока нельзя. Для записи используйте сам пульт или CQ-MixPad.</p>
+   <p><strong>Behringer WING.</strong> Пока нельзя записать снимок на пульт по сети. Экспортируйте файл <code>.snap</code> и перенесите его через USB.</p>
+  </div>
+  <div>
+   <h3>Что осталось проверить на пультах</h3>
+   <p><strong>Soundcraft Ui12 и Ui16.</strong> Спектр с пульта в EQ и GEQ, вызов и сохранение сцен в активном шоу.</p>
+   <p><strong>Allen &amp; Heath CQ-12T и CQ-18T.</strong> Обработку каналов, индикаторы уровня, RTA, выходной GEQ и маршрутизацию входов и USB.</p>
+   <p><strong>Soundcraft Ui24R.</strong> Звучание 24 новых пресетов на реальном пульте.</p>
+   <p><strong>Behringer XR12, XR16 и Midas MR12.</strong> Работу слоя GAIN и маршрутизации с учётом разъёмов каждой модели.</p>
+  </div>
+ </div>
+ <p class="note">Если вы проверили эти функции, <a href="https://github.com/Agarodt/sovietstation-x/issues">расскажите о результате на GitHub</a>. Укажите модель пульта, версию прошивки и версию приложения.</p>
 </section>
 <section id="support" class="wrap">
  <div><h2>Поддержать проект</h2><p>Приложение бесплатно. Ваша поддержка помогает тестировать новые пульты и выпускать обновления.</p></div>
