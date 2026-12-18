@@ -6,21 +6,21 @@
 
 **[Сайт, загрузки и инструкция](https://agarodt.github.io/sovietstation-x/)** · [Что нового](CHANGELOG.md) · [Поддержать проект](https://pay.cloudtips.ru/p/7edfaa87)
 
-## Скачать · 6.0.5
+## Скачать
 
-Расширили обработку входов и выходов на CQ-12T и CQ-18T. В отдельном Android-плеере появились поиск по очереди, подготовка трека через CUE и оставшееся время. [Что ещё требует доработки](https://agarodt.github.io/sovietstation-x/#limitations)
+Обновили поиск Behringer X32 и Midas M32 на Android. Когда на телефоне включены мобильные данные, приложение запоминает, по какой локальной сети ответил пульт, и использует её для подключения. [Что ещё требует доработки](https://agarodt.github.io/sovietstation-x/#limitations)
 
 | Платформа | Файл | Назначение |
 | --- | --- | --- |
-| Android 7.0+ | **[SovietStation 6.0.5](https://github.com/Agarodt/sovietstation-x/releases/download/6.0.5/SovietStation-6.0.5-Android.apk)** | Полная версия для всех шести семейств |
-| macOS 12+, Apple Silicon и Intel | [Архив для Mac](https://github.com/Agarodt/sovietstation-x/releases/download/6.0.5/SovietStation-6.0.5-macOS.zip) | Консоль, MIDI и Wi-Fi-плеер |
-| Windows 10 / 11, x64 | [Архив для Windows](https://github.com/Agarodt/sovietstation-x/releases/download/6.0.5/SovietStation-6.0.5-Windows.zip) | Консоль, MIDI и Wi-Fi-плеер |
-| Android с установленной XQ 1.6.1 | [Обновление XQ 6.0.5](https://github.com/Agarodt/sovietstation-x/releases/download/6.0.5/SovietStation-6.0.5-XQ.apk) | Установка поверх XQ. Три семейства — X32 / M32, X Air / MR и Qu Classic |
+| Android 7.0+ | **[SovietStation 6.0.6](https://github.com/Agarodt/sovietstation-x/releases/download/6.0.6/SovietStation-6.0.6-Android.apk)** | Полная версия для всех шести семейств |
+| macOS 12+, Apple Silicon и Intel | [Архив для Mac 6.0.5](https://github.com/Agarodt/sovietstation-x/releases/download/6.0.5/SovietStation-6.0.5-macOS.zip) | Консоль, MIDI и Wi-Fi-плеер |
+| Windows 10 / 11, x64 | [Архив для Windows 6.0.5](https://github.com/Agarodt/sovietstation-x/releases/download/6.0.5/SovietStation-6.0.5-Windows.zip) | Консоль, MIDI и Wi-Fi-плеер |
+| Android с установленной XQ | [Обновление XQ 6.0.6](https://github.com/Agarodt/sovietstation-x/releases/download/6.0.6/SovietStation-6.0.6-XQ.apk) | Установка поверх XQ. Три семейства — X32 / M32, X Air / MR и Qu Classic |
 | Второе Android-устройство | [Плеер SovietStation 6.0.5](https://github.com/Agarodt/sovietstation-x/releases/download/6.0.5/SovietStation-6.0.5-Player-Android.apk) | Отдельный проигрыватель фонограмм. [Обновление для плеера 1.11 с сайта](https://github.com/Agarodt/sovietstation-x/releases/download/6.0.5/SovietStation-6.0.5-Player-Upgrade-1.11.apk) |
 
 **Переход с XQ.** Установите полную версию рядом с XQ, чтобы получить поддержку всех шести семейств. Настройки и локальные сцены останутся в XQ. Автоматического переноса между редакциями нет. Если важно обновить именно прежнюю установку, скачайте XQ 6.
 
-[Контрольные суммы SHA-256 для версии 6.0.5](https://github.com/Agarodt/sovietstation-x/releases/download/6.0.5/SHA256SUMS.txt) · [Все версии](https://github.com/Agarodt/sovietstation-x/releases)
+[SHA-256 · Android и XQ 6.0.6](https://github.com/Agarodt/sovietstation-x/releases/download/6.0.6/SHA256SUMS.txt) · [SHA-256 · ПК и плеер 6.0.5](https://github.com/Agarodt/sovietstation-x/releases/download/6.0.5/SHA256SUMS.txt) · [Все версии](https://github.com/Agarodt/sovietstation-x/releases)
 
 ## Поддерживаемые пульты в полной версии Android
 
