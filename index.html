@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#16202b">
-  <title>SovietStation 6.1 — бесплатный дистанционный контроллер цифровых пультов</title>
-  <meta name="description" content="Скачать SovietStation 6.1 для Android. Консоль и плеер для macOS и Windows. Управляйте X32/M32, X Air/MR, Qu Classic, Soundcraft Ui, Allen &amp; Heath CQ и Behringer WING. Шлюз для iPhone и iPad, MIDI и плеер.">
+  <title>SovietStation 6.1.1 — бесплатный дистанционный контроллер цифровых пультов</title>
+  <meta name="description" content="Скачать SovietStation 6.1.1 для Android, macOS и Windows. Настройка фейдерных полос, шесть семейств пультов, управление с iPhone и iPad через компьютер. Отдельные сборки для Android 5 и старых Mac.">
   <link rel="canonical" href="https://agarodt.github.io/sovietstation-x/">
-  <meta property="og:title" content="SovietStation 6.1">
-  <meta property="og:description" content="Своя раскладка кнопок и TAP для дилея на каждом слое. Бесплатный дистанционный контроллер для шести семейств цифровых пультов.">
+  <meta property="og:title" content="SovietStation 6.1.1">
+  <meta property="og:description" content="Переносите мьют и EQ над фейдером, меняйте порядок каналов. Бесплатное управление шестью семействами цифровых пультов.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:url" content="https://agarodt.github.io/sovietstation-x/">
@@ -17,7 +17,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon.png">
   <link rel="icon" type="image/png" sizes="512x512" href="icon.png?v=6">
   <link rel="apple-touch-icon" href="assets/touch-icon.png">
-  <link rel="stylesheet" href="site.css?v=6">
+  <link rel="stylesheet" href="site.css?v=611">
 </head>
 <body id="top">
 <svg aria-hidden="true" width="0" height="0" style="position:absolute"><defs>
@@ -37,15 +37,20 @@
  <div class="wrap hero">
   <div class="intro">
    <div class="eyebrow"><span class="live"></span> Управление звуком по Wi-Fi</div>
-   <h1>SovietStation <em>6.1</em></h1>
-   <p>Управляйте пультом из зала, запускайте фонограммы и автоматизируйте микс по&nbsp;MIDI. Всё в одной локальной сети.</p>
+   <h1>SovietStation <em>6.1.1</em></h1>
+   <p>Бесплатный дистанционный контроллер для шести семейств цифровых пультов. Настраивайте микшер под себя, управляйте звуком и фонограммами по Wi-Fi.</p>
    <div class="platforms">
-    <a class="primary" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.1/SovietStation-6.1-Android.apk"><svg class="ic" aria-hidden="true"><use href="#download"/></svg>Скачать для Android</a>
-    <a class="secondary" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.0.5/SovietStation-6.0.5-macOS.zip"><svg class="ic" aria-hidden="true"><use href="#download"/></svg>macOS</a>
-    <a class="secondary" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.0.5/SovietStation-6.0.5-Windows.zip"><svg class="ic" aria-hidden="true"><use href="#download"/></svg>Windows</a>
+    <a class="primary" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.1.1/SovietStation-6.1.1-Android.apk"><svg class="ic" aria-hidden="true"><use href="#download"/></svg>Android 6.0+</a>
+    <a class="secondary" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.1.1/SovietStation-6.1.1-macOS.zip"><svg class="ic" aria-hidden="true"><use href="#download"/></svg>macOS 11+</a>
+    <a class="secondary" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.1.1/SovietStation-6.1.1-Windows-x64.zip"><svg class="ic" aria-hidden="true"><use href="#download"/></svg>Windows x64</a>
    </div>
-   <p class="fine"><span>Бесплатно · </span>Android 7.0+ · версия 6.1 · macOS 12+ и Windows x64 · версия 6.0.5</p>
-   <div class="jump"><a href="#xq">У меня уже есть XQ</a><i></i><a href="#apple">Как подключить iPhone и iPad</a></div>
+   <div class="variants"><span>Другие сборки</span>
+    <a href="https://github.com/Agarodt/sovietstation-x/releases/download/6.1.1/SovietStation-6.1.1-Android5.apk">Android 5.0 / 5.1</a>
+    <a href="https://github.com/Agarodt/sovietstation-x/releases/download/6.1.1/SovietStation-6.1.1-macOS-Legacy.zip">macOS 10.14.4–10.15</a>
+    <a href="https://github.com/Agarodt/sovietstation-x/releases/download/6.1.1/SovietStation-6.1.1-Windows-x86.zip">Windows x86</a>
+   </div>
+   <p class="fine">На Windows 7 SP1, 8 и 8.1 выберите x64 или x86 по разрядности системы. <a href="#compatibility">Что проверено</a></p>
+   <div class="jump"><a href="#xq">Обновить XQ</a><i></i><a href="#apple">iPhone и iPad</a><i></i><a href="#players">Wi-Fi-плеер</a></div>
   </div>
   <div class="visual">
    <svg viewBox="0 0 640 460" class="orbit" aria-hidden="true">
@@ -57,13 +62,15 @@
    </svg>
    <figure>
     <div class="view" role="group" aria-label="Снимки экрана приложения">
-     <button type="button" aria-pressed="true" data-shot="mix">Консоль</button>
+     <button type="button" aria-pressed="true" data-shot="strip">Полосы</button>
+     <button type="button" aria-pressed="false" data-shot="mix">Консоль</button>
      <button type="button" aria-pressed="false" data-shot="gain">Gain</button>
      <button type="button" aria-pressed="false" data-shot="player">Плеер</button>
      <span aria-hidden="true" class="vents"></span>
     </div>
     <div class="screens" aria-live="polite">
-     <img id="mix" width="1100" height="820" src="assets/mix.png?v=6-midi" alt="Консоль с кнопкой MIDI вверху и восемью каналами микшера">
+     <img id="strip" width="736" height="576" src="assets/strip.png" alt="Снимок с планшета. CH4 стоит первым, кнопки включения канала и EQ над фейдерами, соло и посылы внизу.">
+     <img id="mix" hidden width="1100" height="820" src="assets/mix.png?v=6-midi" alt="Консоль с кнопкой MIDI вверху и восемью каналами микшера">
      <img id="gain" hidden width="1100" height="820" src="assets/gain.png?v=6-midi" alt="Слой GAIN с усилением входов в децибелах">
      <img id="player" hidden width="1100" height="820" src="assets/player.png?v=6-midi" alt="Плеер с кнопками «Консоль» и MIDI, очередью треков и CUE">
     </div>
@@ -72,14 +79,23 @@
  </div>
 </div>
 <section id="updates" class="wrap">
- <div class="sectiontitle"><h2>Что нового в версии&nbsp;6.1</h2><a class="arrow" href="https://github.com/Agarodt/sovietstation-x/releases/tag/6.1">Описание релиза <svg class="ic" aria-hidden="true"><use href="#next"/></svg></a></div>
+ <div class="sectiontitle"><h2>Что нового в версии&nbsp;6.1.1</h2><a class="arrow" href="https://github.com/Agarodt/sovietstation-x/releases/tag/6.1.1">Описание релиза <svg class="ic" aria-hidden="true"><use href="#next"/></svg></a></div>
+ <div class="news">
+  <article><span>01</span><h3>Кнопки на полосе</h3><p>В «Раскладке» откройте «Полоса». Перетащите мьют и EQ наверх, соло оставьте снизу. Ненужные кнопки уберите в «Запас». Мьют всегда виден.</p></article>
+  <article><span>02</span><h3>Быстрый доступ</h3><p>Откройте EQ, гейт, компрессор, посылы или антифидбэк прямо с полосы нужного канала. Раскладка сохраняется для модели пульта.</p></article>
+  <article><span>03</span><h3>Порядок фейдеров</h3><p>На вкладке «Фейдеры» удерживайте канал и перетащите его. Нажмите «Сохранить». Меняется только порядок на слое. Патч и уровни на пульте остаются прежними.</p></article>
+  <article><span>04</span><h3>Стерео на AUX</h3><p>Метка ST обозначает стереовход. ST L и ST R показывают левую и правую стороны связанной пары, если известна конфигурация входа.</p></article>
+  <article><span>05</span><h3>Android 5, 6 и 7</h3><p>Для Android 5.0 и 5.1 есть <a href="https://github.com/Agarodt/sovietstation-x/releases/download/6.1.1/SovietStation-6.1.1-Android5.apk">отдельный APK</a>. Для Android 6.0 и новее подходит основная сборка. В обеих версиях доступны все шесть семейств пультов.</p></article>
+  <article><span>06</span><h3>Старые Mac и ПК</h3><p>Для Mac на Intel с macOS 10.14.4–10.15 есть версия Legacy. Для 32-битной Windows добавили x86. <a href="#players">Выбрать сборку</a></p></article>
+ </div>
+ <p class="note"><strong>21 декабря 2026 · 6.1.1.</strong> Редактор полос доступен в Android и XQ. <a href="#limitations">Что ещё требует доработки</a></p>
+ <details><summary>Ранее в SovietStation 6</summary>
+ <p class="note"><strong>6.1 · Android и XQ.</strong> <a href="https://github.com/Agarodt/sovietstation-x/releases/tag/6.1">Раскладка панели и TAP на слое</a></p>
  <div class="news">
   <article><span>01</span><h3>Раскладка кнопок</h3><p>Нажмите «Раскладка» над фейдерами. Удерживайте кнопку и перетащите её в любой из трёх рядов. Оранжевая линия покажет место вставки. В этом режиме кнопки не отправляют команды на пульт.</p></article>
   <article><span>02</span><h3>Порядок для каждой модели</h3><p>Нажмите «Сохранить», и при следующем подключении к той же модели кнопки останутся на своих местах. «Сбросить» → «Сохранить» вернёт исходный порядок. Состав слоёв и назначения TAP сохранятся.</p></article>
   <article><span>03</span><h3>TAP для дилея</h3><p>Откройте «Слои» → «Изменить» → «+ TAP». Выберите слот FX с дилеем и сохраните слой. Задавайте темп касаниями прямо на микшере. На каждом слое можно назначить свой слот.</p></article>
  </div>
- <p class="note"><strong>19 декабря 2026 · Android и XQ.</strong> <a href="#limitations">Что ещё требует доработки</a></p>
- <details><summary>Ранее в SovietStation 6</summary>
  <p class="note"><strong>6.0.6.</strong> Обновили поиск X32 и M32 на Android при включённых мобильных данных. Приложение использует для подключения ту локальную сеть, в которой ответил пульт.</p>
  <div class="news">
   <article><span>01</span><h3>Три новые серии</h3><p>Добавили Soundcraft Ui, Allen &amp; Heath CQ и Behringer WING. Полная версия Android теперь поддерживает шесть семейств пультов.</p></article>
@@ -121,13 +137,14 @@
 </section>
 <section class="wrap" id="players">
  <div class="sectiontitle"><h2>Консоль и плееры</h2></div>
- <p class="desc">В приложении для Mac и Windows раздел «Шлюз для Apple» теперь называется «Консоль». Управляйте пультом с компьютера или подключите iPhone или iPad по QR-коду. Из консоли можно перейти в Wi-Fi-плеер одной кнопкой.</p>
+ <p class="desc">В разделе «Консоль» управляйте пультом с компьютера или подключите iPhone и iPad по QR-коду. В разделе «Плеер» выберите папку с фонограммами. Java уже в комплекте.</p>
  <div class="downloads">
-  <article><h3>macOS</h3><p>macOS 12 и новее, Intel и Apple Silicon. Перенесите <code>SovietStation 6.app</code> из архива в «Программы».</p><a class="secondary" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.0.5/SovietStation-6.0.5-macOS.zip"><svg class="ic" aria-hidden="true"><use href="#download"/></svg>macOS · 6.0.5</a></article>
-  <article><h3>Windows</h3><p>Windows 10 или 11, x64. Распакуйте всю папку и откройте <code>SovietStation.exe</code>. Оставьте вложенные папки рядом с ним.</p><a class="secondary" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.0.5/SovietStation-6.0.5-Windows.zip"><svg class="ic" aria-hidden="true"><use href="#download"/></svg>Windows · 6.0.5</a></article>
-  <article><h3>Android-плеер</h3><p>Фонограммы звучат на втором телефоне или планшете. С микшера можно искать и готовить треки для запуска через CUE.</p><a class="secondary" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.0.5/SovietStation-6.0.5-Player-Android.apk"><svg class="ic" aria-hidden="true"><use href="#download"/></svg>Плеер · 6.0.5</a></article>
+  <article><h3>macOS</h3><p>Для macOS 11 и новее на Intel и Apple Silicon выберите основную сборку. Для macOS 10.14.4–10.15 на Intel выберите Legacy. Перенесите <code>SovietStation 6.app</code> в «Программы».</p><div class="choices"><a class="secondary" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.1.1/SovietStation-6.1.1-macOS.zip"><svg class="ic" aria-hidden="true"><use href="#download"/></svg>macOS 11+</a><a class="secondary" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.1.1/SovietStation-6.1.1-macOS-Legacy.zip"><svg class="ic" aria-hidden="true"><use href="#download"/></svg>Legacy · 10.14.4–10.15</a></div></article>
+  <article><h3>Windows</h3><p>Для Windows 10 и 11 выберите x64. Для 32-битной Windows скачайте x86. Распакуйте всю папку и откройте <code>SovietStation.exe</code>. Сохраните папки bin, lib и runtime рядом с ним.</p><div class="choices"><a class="secondary" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.1.1/SovietStation-6.1.1-Windows-x64.zip"><svg class="ic" aria-hidden="true"><use href="#download"/></svg>Windows x64 · 64 бита</a><a class="secondary" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.1.1/SovietStation-6.1.1-Windows-x86.zip"><svg class="ic" aria-hidden="true"><use href="#download"/></svg>Windows x86 · 32 бита</a></div></article>
+  <article><h3>Плеер для Android</h3><p>Отдельное приложение для второго телефона или планшета на Android 5.0 и новее. Музыка звучит там, где лежат треки. Управляйте очередью с микшера.</p><div class="choices"><a class="secondary" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.1.1/SovietStation-6.1.1-Player-Android.apk"><svg class="ic" aria-hidden="true"><use href="#download"/></svg>Плеер · 6.1.1</a></div></article>
  </div>
- <p class="note">Уже установили плеер 1.11 с этого сайта? <a href="https://github.com/Agarodt/sovietstation-x/releases/download/6.0.5/SovietStation-6.0.5-Player-Upgrade-1.11.apk">Обновите плеер с 1.11 до 6.0.5</a> с сохранением настроек. Для первой установки используйте кнопку «Плеер · 6.0.5».</p>
+ <p class="note">Если вы устанавливали плеер 1.11 с сайта и продолжали обновлять его с прежней подписью, скачайте <a href="https://github.com/Agarodt/sovietstation-x/releases/download/6.1.1/SovietStation-6.1.1-Player-Upgrade-1.11.apk">обновление до 6.1.1 для этой установки</a>. При первой установке используйте обычный плеер.</p>
+ <p class="note" id="compatibility"><strong>Совместимость со старыми ОС.</strong> На Android 5.0–7.1 запуск и перетаскивание проверены в Robolectric. Для старых Android-устройств, macOS 10.14.4–10.15 и Windows 7 SP1, 8 и 8.1 нужна проверка на реальном оборудовании. Перед выступлением проверьте запуск и связь с пультом.</p>
  <div class="guide" id="apple">
   <h3>Как подключить iPhone и iPad</h3>
   <ol>
@@ -146,16 +163,16 @@
  <details><summary>Как назначить MIDI-команду</summary><p>На компьютере откройте «Консоль» или «Плеер» и нажмите <strong>MIDI</strong> на верхней панели. Выберите входной порт и нажмите «Подключить».</p><p>Выберите действие и, если нужно, канал. Нажмите MIDI Learn и отправьте команду с контроллера или MIDI-дорожки. Например, в Logic Pro можно связать CC20 с фейдером CH 01.</p></details>
 </section>
 <section id="install" class="wrap">
- <div class="sectiontitle"><h2>Установка и обновление</h2><a class="arrow" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.0.5/SHA256SUMS.txt">SHA-256 · ПК и плеер 6.0.5</a><a class="arrow" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.1/SHA256SUMS.txt">SHA-256 · Android и XQ 6.1</a></div>
+ <div class="sectiontitle"><h2>Установка и обновление</h2><a class="arrow" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.1.1/SHA256SUMS.txt">SHA-256 всех файлов · 6.1.1</a></div>
  <div class="instructions">
-  <div><h3>Android 7.0 и новее</h3>
-   <ol><li>Скачайте <a href="https://github.com/Agarodt/sovietstation-x/releases/download/6.1/SovietStation-6.1-Android.apk">полную версию SovietStation 6.1</a> и откройте APK. Если Android запросит разрешение на установку из этого источника, подтвердите его для своего браузера или файлового менеджера.</li>
+  <div><h3>Android · полная версия</h3>
+   <ol><li>Выберите APK для <a href="https://github.com/Agarodt/sovietstation-x/releases/download/6.1.1/SovietStation-6.1.1-Android.apk">Android 6.0 и новее</a> или <a href="https://github.com/Agarodt/sovietstation-x/releases/download/6.1.1/SovietStation-6.1.1-Android5.apk">Android 5.0 и 5.1</a>. Откройте файл. Если Android попросит, разрешите установку из браузера или файлового менеджера.</li>
    <li>Подключите телефон или планшет к сети пульта. Выберите модель и найдите пульт или введите его IP-адрес. Изучить интерфейс можно в режиме «Без пульта».</li></ol>
   </div>
   <div id="xq"><h3>Если у вас XQ</h3>
    <p>Для всех шести семейств установите полную версию рядом с XQ. Настройки и локальные сцены останутся в XQ и автоматически не перенесутся. Сохраните старое приложение.</p>
    <p>Чтобы сохранить данные, установите обновление XQ поверх своей версии. В этой редакции доступны X32 / M32, X Air / MR и Qu Classic.</p>
-   <a class="arrow" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.1/SovietStation-6.1-XQ.apk">Скачать обновление XQ 6.1 <svg class="ic" aria-hidden="true"><use href="#next"/></svg></a>
+   <p><a class="arrow" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.1.1/SovietStation-6.1.1-XQ.apk">XQ для Android 6.0 и новее</a><br><a class="arrow" href="https://github.com/Agarodt/sovietstation-x/releases/download/6.1.1/SovietStation-6.1.1-Android5-XQ.apk">XQ для Android 5.0 и 5.1</a></p>
   </div>
  </div>
  <details><summary>Первый запуск на компьютере</summary>
@@ -175,7 +192,7 @@
  </details>
 </section>
 <section id="limitations" class="wrap" aria-labelledby="limitations-heading">
- <div class="sectiontitle"><h2 id="limitations-heading">Что ещё требует доработки</h2><span class="eyebrow">Android 6.1</span></div>
+ <div class="sectiontitle"><h2 id="limitations-heading">Что ещё требует доработки</h2><span class="eyebrow">Android · 6.1.1</span></div>
  <div class="instructions">
   <div>
    <h3>Ограничения по моделям</h3>
@@ -199,7 +216,7 @@
 </section>
 </main>
 <footer class="wrap">
- <a class="wordmark" href="#top"><img src="icon.png?v=6" width="52" height="52" alt="">SovietStation 6</a>
+ <a class="wordmark" href="#top"><img src="icon.png?v=6" width="52" height="52" alt="">SovietStation 6.1.1</a>
  <a href="https://github.com/Agarodt/sovietstation-x/releases">Все релизы</a>
  <a href="https://github.com/Agarodt/sovietstation-x/issues">Сообщить о проблеме</a>
  <a href="https://github.com/Agarodt/sovietstation-x">GitHub</a>

@@ -1,31 +1,38 @@
 <img src="icon.png" width="120" align="right" alt="Эмблема SovietStation 6">
 
-# SovietStation 6.1
+# SovietStation 6.1.1
 
 Бесплатный дистанционный контроллер цифровых пультов. Микшер для Android, приложение для Mac и Windows с Wi-Fi-плеером, MIDI Learn и шлюзом для iPhone и iPad.
 
 **[Сайт, загрузки и инструкция](https://agarodt.github.io/sovietstation-x/)** · [Что нового](CHANGELOG.md) · [Поддержать проект](https://pay.cloudtips.ru/p/7edfaa87)
 
-## Что нового в 6.1 для Android и XQ
+## Что нового в 6.1.1
 
-- **Раскладка кнопок.** Нажмите «Раскладка», удерживайте кнопку и перетащите её в нужное место в любом из трёх рядов. Сохранённый порядок привязан к модели пульта.
-- **TAP для дилея.** В меню «Слои» → «Изменить» → «+ TAP» выберите слот FX с дилеем. Сохраните слой и задавайте темп касаниями на микшере. Для каждого слоя можно выбрать свой слот.
+- **Настройка фейдерной полосы в Android.** Откройте «Раскладка» → «Полоса». Удерживайте кнопку и перетащите её над фейдером или под него. Например, поставьте Mute и EQ сверху, а соло оставьте снизу. Ненужные функции уберите в «Запас». Мьют всегда остаётся на полосе.
+- **Быстрый доступ.** Одно нажатие открывает EQ, компрессор, гейт, посылы или антифидбэк именно выбранного канала. Доступные действия зависят от канала и модели пульта.
+- **Порядок каналов.** В «Раскладке» откройте «Фейдеры», перетащите каналы и нажмите «Сохранить». Изменится порядок на текущем слое. Патч и уровни на пульте сохранятся.
+- **Стерео на AUX.** Метка ST обозначает стереополосу. ST L и ST R показывают левый и правый каналы связанной пары, когда известна конфигурация входа.
 
-[Совместимые эффекты и инструкция](https://github.com/Agarodt/sovietstation-x/releases/tag/6.1) · [Что ещё требует доработки](https://agarodt.github.io/sovietstation-x/#limitations)
+В 6.1 также появились [перенос кнопок панели и TAP на слое](https://github.com/Agarodt/sovietstation-x/releases/tag/6.1).
 
-## Скачать
+## Скачать 6.1.1
 
-| Платформа | Файл | Назначение |
-| --- | --- | --- |
-| Android 7.0+ | **[SovietStation 6.1](https://github.com/Agarodt/sovietstation-x/releases/download/6.1/SovietStation-6.1-Android.apk)** | Полная версия для всех шести семейств |
-| macOS 12+, Apple Silicon и Intel | [Архив для Mac 6.0.5](https://github.com/Agarodt/sovietstation-x/releases/download/6.0.5/SovietStation-6.0.5-macOS.zip) | Консоль, MIDI и Wi-Fi-плеер |
-| Windows 10 / 11, x64 | [Архив для Windows 6.0.5](https://github.com/Agarodt/sovietstation-x/releases/download/6.0.5/SovietStation-6.0.5-Windows.zip) | Консоль, MIDI и Wi-Fi-плеер |
-| Android с установленной XQ | [Обновление XQ 6.1](https://github.com/Agarodt/sovietstation-x/releases/download/6.1/SovietStation-6.1-XQ.apk) | Установка поверх XQ. Три семейства — X32 / M32, X Air / MR и Qu Classic |
-| Второе Android-устройство | [Плеер SovietStation 6.0.5](https://github.com/Agarodt/sovietstation-x/releases/download/6.0.5/SovietStation-6.0.5-Player-Android.apk) | Отдельный проигрыватель фонограмм. [Обновление для плеера 1.11 с сайта](https://github.com/Agarodt/sovietstation-x/releases/download/6.0.5/SovietStation-6.0.5-Player-Upgrade-1.11.apk) |
+| Устройство | Скачать |
+| --- | --- |
+| Android 6.0 и новее, полная версия | [Android.apk](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.1/SovietStation-6.1.1-Android.apk) |
+| Android 5.0 и 5.1, полная версия | [Android5.apk](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.1/SovietStation-6.1.1-Android5.apk) |
+| Обновление XQ на Android 6.0+ или 5.x | [XQ.apk](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.1/SovietStation-6.1.1-XQ.apk) или [Android5-XQ.apk](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.1/SovietStation-6.1.1-Android5-XQ.apk) |
+| macOS 11 и новее, Intel и Apple Silicon | [macOS.zip](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.1/SovietStation-6.1.1-macOS.zip) |
+| macOS 10.14.4–10.15 на Intel | [macOS-Legacy.zip](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.1/SovietStation-6.1.1-macOS-Legacy.zip) |
+| Windows 10 и 11, также 7 SP1, 8 и 8.1 для проверки | [Windows-x64.zip](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.1/SovietStation-6.1.1-Windows-x64.zip) для 64 бит, [Windows-x86.zip](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.1/SovietStation-6.1.1-Windows-x86.zip) для 32 бит |
+| Отдельный Wi-Fi-плеер на Android 5.0+ | [Player-Android.apk](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.1/SovietStation-6.1.1-Player-Android.apk) |
+| Обновление плеера 1.11 с сайта и его версии 6.0.5 с прежней подписью | [Player-Upgrade-1.11.apk](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.1/SovietStation-6.1.1-Player-Upgrade-1.11.apk) |
 
-**Переход с XQ.** Установите полную версию рядом с XQ, чтобы получить поддержку всех шести семейств. Настройки и локальные сцены останутся в XQ. Автоматического переноса между редакциями нет. Если важно обновить именно прежнюю установку, скачайте XQ 6.1.
+**Обновление XQ.** Установите полную версию рядом с XQ, чтобы получить поддержку всех шести семейств. Настройки и локальные сцены останутся в XQ. Для обновления прежней установки выбирайте XQ.
 
-[SHA-256 · Android и XQ 6.1](https://github.com/Agarodt/sovietstation-x/releases/download/6.1/SHA256SUMS.txt) · [SHA-256 · ПК и плеер 6.0.5](https://github.com/Agarodt/sovietstation-x/releases/download/6.0.5/SHA256SUMS.txt) · [Все версии](https://github.com/Agarodt/sovietstation-x/releases)
+На Android 5–7.1 запуск и перетаскивание проверены в Robolectric. На старых устройствах, в том числе Mac и Windows, перед выступлением проверьте запуск и подключение к пульту.
+
+[SHA-256 всех файлов](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.1/SHA256SUMS.txt) · [Все версии](https://github.com/Agarodt/sovietstation-x/releases) · [Что ещё требует доработки](https://agarodt.github.io/sovietstation-x/#limitations)
 
 ## Поддерживаемые пульты в полной версии Android
 
