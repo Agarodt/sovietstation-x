@@ -1,12 +1,20 @@
 <img src="icon.png" width="120" align="right" alt="Эмблема SovietStation 6">
 
-# SovietStation 6.1.1
+# SovietStation 6.1.2
 
 Бесплатный дистанционный контроллер цифровых пультов. Микшер для Android, приложение для Mac и Windows с Wi-Fi-плеером, MIDI Learn и шлюзом для iPhone и iPad.
 
 **[Сайт, загрузки и инструкция](https://agarodt.github.io/sovietstation-x/)** · [Что нового](CHANGELOG.md) · [Поддержать проект](https://pay.cloudtips.ru/p/7edfaa87)
 
-## Что нового в 6.1.1
+## Что нового в 6.1.2
+
+**Подключение к Soundcraft Ui12, Ui16 и Ui24R**
+
+- На Android приложение запоминает, через какую сеть откликнулся пульт, и использует её при подключении. Это помогает при включённых мобильных данных.
+- Если соединение установлено, но пульт не прислал параметры, SovietStation пробует другой доступный маршрут. На macOS и Windows при повторном подключении приложение заново проверяет сетевые адаптеры.
+- На Android диагностика Ui проверяет соединение WebSocket и показывает, на каком этапе перестали приходить ответы.
+
+## Ранее в 6.1.1
 
 - **Настройка фейдерной полосы в Android.** Откройте «Раскладка» → «Полоса». Удерживайте кнопку и перетащите её над фейдером или под него. Например, поставьте Mute и EQ сверху, а соло оставьте снизу. Ненужные функции уберите в «Запас». Мьют всегда остаётся на полосе.
 - **Быстрый доступ.** Одно нажатие открывает EQ, компрессор, гейт, посылы или антифидбэк именно выбранного канала. Доступные действия зависят от канала и модели пульта.
@@ -15,24 +23,22 @@
 
 В 6.1 также появились [перенос кнопок панели и TAP на слое](https://github.com/Agarodt/sovietstation-x/releases/tag/6.1).
 
-## Скачать 6.1.1
+## Скачать 6.1.2
 
 | Устройство | Скачать |
 | --- | --- |
-| Android 6.0 и новее, полная версия | [Android.apk](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.1/SovietStation-6.1.1-Android.apk) |
-| Android 5.0 и 5.1, полная версия | [Android5.apk](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.1/SovietStation-6.1.1-Android5.apk) |
-| Обновление XQ на Android 6.0+ или 5.x | [XQ.apk](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.1/SovietStation-6.1.1-XQ.apk) или [Android5-XQ.apk](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.1/SovietStation-6.1.1-Android5-XQ.apk) |
-| macOS 11 и новее, Intel и Apple Silicon | [macOS.zip](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.1/SovietStation-6.1.1-macOS.zip) |
-| macOS 10.14.4–10.15 на Intel | [macOS-Legacy.zip](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.1/SovietStation-6.1.1-macOS-Legacy.zip) |
-| Windows 10 и 11, также 7 SP1, 8 и 8.1 для проверки | [Windows-x64.zip](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.1/SovietStation-6.1.1-Windows-x64.zip) для 64 бит, [Windows-x86.zip](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.1/SovietStation-6.1.1-Windows-x86.zip) для 32 бит |
-| Отдельный Wi-Fi-плеер на Android 5.0+ | [Player-Android.apk](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.1/SovietStation-6.1.1-Player-Android.apk) |
+| Android 6.0 и новее, полная версия | [Android.apk](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.2/SovietStation-6.1.2-Android.apk) |
+| Android 5.0 и 5.1, полная версия | [Android5.apk](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.2/SovietStation-6.1.2-Android5.apk) |
+| macOS 11 и новее, Intel и Apple Silicon | [macOS.zip](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.2/SovietStation-6.1.2-macOS.zip) |
+| macOS 10.14.4–10.15 на Intel | [macOS-Legacy.zip](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.2/SovietStation-6.1.2-macOS-Legacy.zip) |
+| Windows 10 и 11, также 7 SP1, 8 и 8.1 для проверки | [Windows-x64.zip](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.2/SovietStation-6.1.2-Windows-x64.zip) для 64 бит, [Windows-x86.zip](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.2/SovietStation-6.1.2-Windows-x86.zip) для 32 бит |
+| Отдельный Wi-Fi-плеер 6.1.1 на Android 5.0+ | [Player-Android.apk](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.1/SovietStation-6.1.1-Player-Android.apk) |
 | Обновление плеера 1.11 с сайта и его версии 6.0.5 с прежней подписью | [Player-Upgrade-1.11.apk](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.1/SovietStation-6.1.1-Player-Upgrade-1.11.apk) |
 
-**Обновление XQ.** Установите полную версию рядом с XQ, чтобы получить поддержку всех шести семейств. Настройки и локальные сцены останутся в XQ. Для обновления прежней установки выбирайте XQ.
 
 На Android 5–7.1 запуск и перетаскивание проверены в Robolectric. На старых устройствах, в том числе Mac и Windows, перед выступлением проверьте запуск и подключение к пульту.
 
-[SHA-256 всех файлов](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.1/SHA256SUMS.txt) · [Все версии](https://github.com/Agarodt/sovietstation-x/releases) · [Что ещё требует доработки](https://agarodt.github.io/sovietstation-x/#limitations)
+[SHA-256 сборок 6.1.2](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.2/SHA256SUMS.txt) · [Все версии](https://github.com/Agarodt/sovietstation-x/releases) · [Что ещё требует доработки](https://agarodt.github.io/sovietstation-x/#limitations)
 
 ## Поддерживаемые пульты в полной версии Android
 

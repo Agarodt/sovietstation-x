@@ -71,7 +71,6 @@ li{padding-left:4px;margin:7px 0}
 li::marker{color:var(--coral);font-weight:bold}
 .guide p,.instructions p,details p{margin-top:14px}
 .instructions{display:grid;grid-template-columns:1fr 1fr;gap:6%;margin-bottom:30px}
-#xq .arrow{margin-top:16px}
 details{border-top:1px solid var(--line)}
 summary{cursor:pointer;list-style:none;font-size:18px;font-weight:620;letter-spacing:-.018em;display:flex;align-items:center;justify-content:space-between;gap:1em;padding:19px 0}
 summary::-webkit-details-marker{display:none}
