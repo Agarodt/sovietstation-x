@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 280 150">
+ <defs>
+  <linearGradient id="face" x2="0" y2="1"><stop stop-color="#455d71"/><stop offset="1" stop-color="#182a3a"/></linearGradient>
+  <linearGradient id="cap" x2="0" y2="1"><stop stop-color="#fffbec"/><stop offset="1" stop-color="#cbbaa5"/></linearGradient>
+  <g id="knob"><circle r="5" fill="#0a131d"/><circle cy="-1.3" r="4.5" fill="#25384a" stroke="#a3bac7" stroke-width=".9"/><path d="M0-1v-4" stroke="#f6ebda" stroke-width="1.8"/></g>
+  <g id="set"><use xlink:href="#knob"/><use xlink:href="#knob" x="17"/><use xlink:href="#knob" x="34"/><use xlink:href="#knob" x="51"/></g>
+  <g id="rail">
+   <rect x="-8.4" y="-22" width="17" height="86" rx="2" fill="#11202c" stroke="#3c5367"/>
+   <rect x="-6.2" y="-18" width="12.4" height="7" rx="1" fill="currentColor"/>
+   <path d="M-4-6h8" stroke="#adc6cf" stroke-width="3"/>
+   <path d="M0 1V46" stroke="#060e15" stroke-width="3"/>
+   <path d="M-5 1V46" stroke="#829aac" stroke-width="2" stroke-dasharray="1 4"/>
+   <rect x="-5" y="52" width="10" height="5" rx="1.5" fill="#465d6c"/>
+  </g>
+  <g id="f"><rect x="-6.5" y="-5" width="13" height="12" rx="1.6" fill="#06121e"/><rect x="-6.5" y="-6" width="13" height="11" rx="1.6" fill="url(#cap)"/><path d="M-6-1H6" stroke="#24303a" stroke-width="1.8"/></g>
+ </defs>
+ <path d="M21 18Q22 11 29 11H251Q258 11 259 18L277 126V136Q277 143 271 143H9Q3 143 3 136V126Z" fill="#09141e" stroke="#628094" stroke-width="1.4"/>
+ <path d="M23 14Q24 9 29 9H251Q256 9 257 14L276 125Q277 131 271 131H9Q3 131 4 125Z" fill="url(#face)" stroke="#94acbc" stroke-width="1.6"/>
+ <path d="M26 12 8 126M254 12 272 126" stroke="#0c1923" stroke-width="5"/>
+ <g transform="translate(140 13) scale(.99 .83)">
+  <rect x="-110" y="1" width="65" height="43" rx="3" fill="#172838"/>
+  <use xlink:href="#set" x="-103" y="13"/><use xlink:href="#set" x="-103" y="29"/>
+  <rect x="-40" y="0" width="80" height="46" rx="4" fill="#0a1620" stroke="#7192a5"/>
+  <rect x="-35" y="5" width="70" height="36" rx="1" fill="#153247"/>
+  <path d="M-35 13H35M-35 22H35M-35 31H35M-16 5V41M1 5V41M17 5V41" stroke="#416074"/>
+  <path d="M-35 34Q-24 12 -17 21T0 21T16 14T35 20" fill="none" stroke="#ff9978" stroke-width="2"/>
+  <rect x="45" y="1" width="65" height="43" rx="3" fill="#172838"/>
+  <use xlink:href="#set" x="52" y="13"/><path d="M48 29H78" stroke="#80e8c3" stroke-width="7" stroke-dasharray="6 3"/>
+  <path d="M85 29H108" stroke="#ff9074" stroke-width="7" stroke-dasharray="6 3"/>
+ </g>
+ <g transform="translate(140 72) scale(1.02 .84)">
+  <g color="#8cddfa"><use xlink:href="#rail" x="-108"/><use xlink:href="#rail" x="-89"/><use xlink:href="#rail" x="-70"/><use xlink:href="#rail" x="-51"/></g>
+  <g color="#87e4c8"><use xlink:href="#rail" x="-32"/><use xlink:href="#rail" x="-13"/><use xlink:href="#rail" x="6"/><use xlink:href="#rail" x="25"/></g>
+  <g color="#ffd68b"><use xlink:href="#rail" x="47"/><use xlink:href="#rail" x="66"/><use xlink:href="#rail" x="85"/></g>
+  <use xlink:href="#rail" x="108" color="#ff866a"/>
+  <use xlink:href="#f" x="-108" y="8"/><use xlink:href="#f" x="-89" y="29"/><use xlink:href="#f" x="-70" y="17"/><use xlink:href="#f" x="-51" y="11"/>
+  <use xlink:href="#f" x="-32" y="34"/><use xlink:href="#f" x="-13" y="9"/><use xlink:href="#f" x="6" y="21"/><use xlink:href="#f" x="25" y="27"/>
+  <use xlink:href="#f" x="47" y="10"/><use xlink:href="#f" x="66" y="29"/><use xlink:href="#f" x="85" y="21"/><use xlink:href="#f" x="108" y="13"/>
+ </g>
+</svg>
