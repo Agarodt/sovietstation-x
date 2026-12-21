@@ -17,7 +17,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon.png">
   <link rel="icon" type="image/png" sizes="512x512" href="icon.png?v=6">
   <link rel="apple-touch-icon" href="assets/touch-icon.png">
-  <link rel="stylesheet" href="site.css?v=611-legacy1">
+  <link rel="stylesheet" href="site.css?v=611-screens">
 </head>
 <body id="top">
 <svg aria-hidden="true" width="0" height="0" style="position:absolute"><defs>
@@ -64,17 +64,22 @@
       <path d="M6 16Q32 -6 58 16M14 25Q32 9 50 25M23 33Q32 25 41 33"/><circle cx="32" cy="42" r="3.5" stroke="none" fill="currentColor"/>
      </svg>Wi-Fi
     </div>
-    <a href="#players" class="computer"><img src="assets/playback.svg" alt="" width="224" height="150">Wi-Fi-плеер</a>
+    <button class="computer" type="button" data-preview="Wi-Fi-плеер на компьютере" aria-label="Увеличить интерфейс Wi-Fi-плеера на компьютере" aria-haspopup="dialog">
+     <span class="laptop">
+      <span class="laptop-screen"><img width="1100" height="820" src="assets/player.png" alt="Плеер SovietStation с очередью фонограмм, плейлистами и кнопкой CUE"></span>
+     </span>
+     Wi-Fi-плеер
+    </button>
    </div>
    <div class="remote">
-    <a class="tablet" href="assets/mix.png" aria-label="Увеличить снимок экрана управления пультом">
-     <img width="1100" height="820" src="assets/mix.png" alt="Консоль SovietStation с фейдерами, посылами и обработкой каналов">
-    </a>
-    <a class="phone" href="assets/player.png" aria-label="Увеличить снимок экрана Wi-Fi-плеера">
-     <span class="now-playing">Плеер</span>
-     <span class="player-crop"><img src="assets/player.png" width="1100" height="820" alt="Wi-Fi-плеер SovietStation с выбором плейлиста, паузой и подготовкой следующего трека"></span>
-    </a>
+    <button class="tablet" type="button" data-preview="Планшет · Android" aria-label="Увеличить эквалайзер на планшете Android" aria-haspopup="dialog">
+     <img width="1280" height="800" src="assets/android-tablet.png" alt="Эквалайзер четвёртого канала в SovietStation на планшете Android">
+    </button>
+    <button class="phone" type="button" data-preview="Телефон · Android" aria-label="Увеличить микшер на телефоне Android" aria-haspopup="dialog">
+     <img width="1080" height="2344" src="assets/android-phone.png" alt="Восемь фейдеров микшера SovietStation на телефоне Android">
+    </button>
    </div>
+   <p class="remote-label">Планшет и телефон <span>·</span> Android</p>
   </div>
  </div>
 </div>
@@ -237,5 +242,78 @@
  <a href="https://github.com/Agarodt/sovietstation-x/issues">Сообщить о проблеме</a>
  <a href="https://github.com/Agarodt/sovietstation-x">GitHub</a>
 </footer>
+<dialog id="preview" role="dialog" aria-modal="true" aria-labelledby="preview-title">
+ <div class="preview-bar">
+  <strong id="preview-title"></strong>
+  <button type="button" class="preview-close">
+   <svg aria-hidden="true" class="ic" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></svg>Закрыть
+  </button>
+ </div>
+ <div class="preview-body"></div>
+</dialog>
+<script>
+(function () {
+  const dialog = document.getElementById('preview');
+  const title = document.getElementById('preview-title');
+  const body = dialog.querySelector('.preview-body');
+  const closeButton = dialog.querySelector('.preview-close');
+  const previews = document.querySelectorAll('[data-preview]');
+  let trigger = null;
+
+  function show(button) {
+    trigger = button;
+    title.textContent = button.dataset.preview;
+    body.appendChild(button.querySelector('img').cloneNode());
+    document.documentElement.classList.add('preview-open');
+    if (dialog.showModal) dialog.showModal();
+    else dialog.setAttribute('open', '');
+    closeButton.focus();
+  }
+
+  function hide() {
+    if (!trigger) return;
+    if (dialog.close) dialog.close();
+    else dialog.removeAttribute('open');
+    document.documentElement.classList.remove('preview-open');
+    body.textContent = '';
+    trigger.focus({preventScroll: true});
+    trigger = null;
+  }
+
+  function dismiss() {
+    if (!trigger) return;
+    hide();
+    if (history.state && history.state.ssPreview) history.back();
+  }
+
+  for (let i = 0; i < previews.length; i++) {
+    previews[i].addEventListener('click', function () {
+      if (trigger) return;
+      show(this);
+      // Keep the original URL and scroll position for the browser Back button.
+      try { history.pushState({ssPreview: i + 1}, ''); } catch (_) {}
+    });
+  }
+  window.addEventListener('popstate', function (event) {
+    const button = event.state && previews[event.state.ssPreview - 1];
+    if (button && !trigger) show(button);
+    else if (!button) hide();
+  });
+  closeButton.addEventListener('click', dismiss);
+  dialog.addEventListener('click', function (event) {
+    if (event.target === dialog || body.contains(event.target)) dismiss();
+  });
+  dialog.addEventListener('cancel', function (event) {
+    event.preventDefault();
+    dismiss();
+  });
+  if (!dialog.showModal) {
+    dialog.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape') dismiss();
+      if (event.key === 'Tab') event.preventDefault();
+    });
+  }
+})();
+</script>
 </body>
 </html>
