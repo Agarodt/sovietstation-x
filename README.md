@@ -55,7 +55,7 @@
 | Android 6.0 и новее, полная версия | [Android.apk](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.4/SovietStation-6.1.4-Android.apk) |
 | Android 5.0 и 5.1, полная версия | [Android5.apk](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.4/SovietStation-6.1.4-Android5.apk) |
 | macOS 11 и новее, Intel и Apple Silicon | [macOS.zip](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.3/SovietStation-6.1.3-macOS.zip) |
-| macOS 10.14.4–10.15 на Intel | [macOS-Legacy.zip](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.3/SovietStation-6.1.3-macOS-Legacy.zip) |
+| macOS 10.14.4–10.15 на Intel | [macOS Legacy с исправлением подключения](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.3/SovietStation-6.1.3-macOS-Legacy-ConnectFix.zip) |
 | Windows 10 и 11, также 7 SP1, 8 и 8.1 для проверки | [Windows-x64.zip](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.3/SovietStation-6.1.3-Windows-x64.zip) для 64 бит, [Windows-x86.zip](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.3/SovietStation-6.1.3-Windows-x86.zip) для 32 бит |
 | Отдельный Wi-Fi-плеер 6.1.3 на Android 5.0+ | [Player-Android.apk](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.3/SovietStation-6.1.3-Player-Android.apk) |
 | Обновление плеера 1.11 с сайта и его версии 6.0.5 с прежней подписью | [Player-Upgrade-1.11.apk](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.3/SovietStation-6.1.3-Player-Upgrade-1.11.apk) |
@@ -63,7 +63,7 @@
 
 На Android 5–7.1 запуск и перетаскивание проверены в Robolectric. На старых устройствах, в том числе Mac и Windows, перед выступлением проверьте запуск и подключение к пульту.
 
-[SHA-256 контроллера 6.1.4](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.4/SHA256SUMS.txt) · [SHA-256 сборок 6.1.3](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.3/SHA256SUMS.txt) · [Все версии](https://github.com/Agarodt/sovietstation-x/releases) · [Что ещё требует доработки](https://agarodt.github.io/sovietstation-x/#limitations)
+[SHA-256 контроллера 6.1.4](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.4/SHA256SUMS.txt) · [SHA-256 сборок 6.1.3](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.3/SHA256SUMS.txt) · [SHA-256 для исправленной macOS Legacy](https://github.com/Agarodt/sovietstation-x/releases/download/6.1.3/macOS-Legacy-ConnectFix-SHA256.txt) · [Все версии](https://github.com/Agarodt/sovietstation-x/releases) · [Что ещё требует доработки](https://agarodt.github.io/sovietstation-x/#limitations)
 
 ## Поддерживаемые пульты в полной версии Android
 
