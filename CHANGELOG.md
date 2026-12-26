@@ -2,6 +2,10 @@
 
 [Загрузки и установка](https://agarodt.github.io/sovietstation-x/) · [Все релизы](https://github.com/Agarodt/sovietstation-x/releases)
 
+## [6.1.6 · 26 декабря 2026](https://github.com/Agarodt/sovietstation-x/releases/tag/6.1.6)
+
+Кнопка «USB ПЛЕЕР» в верхней панели Android теперь оформлена как остальные кнопки. Она доступна при подключении к пульту и в деморежиме.
+
 ## [6.1.5 · 26 декабря 2026](https://github.com/Agarodt/sovietstation-x/releases/tag/6.1.5)
 
 **USB-плеер пульта на Android**
